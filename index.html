@@ -1,0 +1,3710 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aitelz - Exact Replica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-container">
+        <div class="logo" style="gap: 0">
+          <img
+            src="https://raw.githubusercontent.com/Rvjais/AItelz/main/src/assets/aitelz_transparent.png"
+            alt="AItelz Logo"
+            style="height: 48px; width: auto; object-fit: contain"
+          />
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="nav desktop-nav">
+          <a href="#flow" class="nav-link">Flow</a>
+          <a href="#business-solution" class="nav-link">Solutions</a>
+          <a href="#setup-steps" class="nav-link">Setup</a>
+          <a href="#pricing" class="nav-link">Pricing</a>
+          <a href="#roi" class="nav-link">ROI Calculator</a>
+          <button class="demo-button">
+            <a
+              href="https://wa.me/919648165493?text=Hello%20AItelz%20im%20intrested%20i%20the%20voice%20chatbot"
+              target="_blank"
+              style="color: white; text-decoration: none"
+            >
+              Book a Demo
+            </a>
+          </button>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            id="mobile-menu-icon"
+          >
+            <path d="M3 12h18M3 6h18M3 18h18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Nav Dropdown -->
+      <nav
+        class="mobile-nav"
+        id="mobile-nav"
+        style="display: none; height: 0; opacity: 0; transition: all 0.3s ease"
+      >
+        <a href="#flow" onclick="toggleMobileMenu()">Flow</a>
+        <a href="#business-solution" onclick="toggleMobileMenu()">Solutions</a>
+        <a href="#setup-steps" onclick="toggleMobileMenu()">Setup</a>
+        <a href="#pricing" onclick="toggleMobileMenu()">Pricing</a>
+        <a href="#roi" onclick="toggleMobileMenu()">ROI Calculator</a>
+        <button class="demo-button">
+          <a
+            href="https://wa.me/919648165493?text=Hello%20AItelz%20im%20intrested%20i%20the%20voice%20chatbot"
+            target="_blank"
+            style="color: white; text-decoration: none"
+          >
+            Book a Demo
+          </a>
+        </button>
+      </nav>
+    </header>
+    <script>
+      function toggleMobileMenu() {
+        const nav = document.getElementById("mobile-nav");
+        const icon = document.getElementById("mobile-menu-icon");
+        if (nav.style.display === "none") {
+          nav.style.display = "flex";
+          setTimeout(() => {
+            nav.style.height = "auto";
+            nav.style.opacity = "1";
+          }, 10);
+          icon.innerHTML = '<path d="M18 6L6 18M6 6l12 12" />';
+        } else {
+          nav.style.height = "0";
+          nav.style.opacity = "0";
+          setTimeout(() => {
+            nav.style.display = "none";
+          }, 300);
+          icon.innerHTML = '<path d="M3 12h18M3 6h18M3 18h18" />';
+        }
+      }
+    </script>
+
+    <main class="pt-[140px] w-full">
+      <section
+        class="hero w-full relative flex flex-col items-center pb-12 min-h-screen text-slate-900 selection:bg-blue-100 selection:text-blue-900 overflow-hidden"
+        id="home"
+      >
+        <!-- TOP CONTENT AREA  -->
+        <div
+          class="w-full max-w-[1200px] mx-auto px-6 pb-4 z-30 relative min-h-[260px] flex flex-col items-center justify-center text-center"
+        >
+          <!-- Badge -->
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            AI-Powered Voice Calls
+          </div>
+          <!-- Headline -->
+          <h1 class="hero-headline">
+            Talk to your customers<br />
+            <span class="hero-headline-accent">without lifting a finger</span>
+          </h1>
+          <!-- Sub-headline -->
+          <p class="hero-subtext">
+            <span class="hero-subtext-brand">AItelz</span> automates
+            <span class="hero-subtext-highlight"
+              >inbound &amp; outbound calls</span
+            >
+            with
+            <span class="hero-subtext-highlight"
+              >human-like AI voice agents</span
+            >
+            — so your team focuses on what matters most.
+          </p>
+        </div>
+
+        <div
+          class="relative w-full max-w-[1200px] h-[450px] md:h-[504px] mx-auto"
+        >
+          <!-- SVG Connecting Lines Layer -->
+          <svg
+            class="desktop-only absolute inset-0 w-full h-full pointer-events-none z-0"
+            viewBox="0 0 1200 600"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <defs>
+              <linearGradient
+                id="line-gradient"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="0%"
+              >
+                <stop offset="0%" stopColor="#f87171" stopOpacity="0.2" />
+                <stop offset="50%" stopColor="#a855f7" stopOpacity="0.3" />
+                <stop offset="100%" stopColor="#3b82f6" stopOpacity="0.2" />
+              </linearGradient>
+            </defs>
+
+            <!-- LEFT SIDE MAIN PATHS -->
+            <path
+              class="diagram-path"
+              d="M 220 50 L 330 50 Q 350 50 350 70 L 350 140 Q 350 160 370 160 L 460 160"
+            />
+            <path
+              class="diagram-path"
+              d="M 180 220 L 320 220 Q 340 220 340 230 L 340 240 Q 340 250 360 250 L 440 250"
+            />
+            <path class="diagram-path" d="M 260 310 L 440 310" />
+            <path
+              class="diagram-path"
+              d="M 210 440 L 320 440 Q 340 440 340 420 L 340 390 Q 340 370 360 370 L 450 370"
+            />
+            <path
+              class="diagram-path"
+              d="M 280 560 L 340 560 Q 360 560 360 540 L 360 490 Q 360 470 380 470 L 460 470"
+            />
+
+            <!-- Glowing Animated Trails - Left -->
+            <path
+              class="diagram-path-glow flow-right delay-1"
+              d="M 220 50 L 330 50 Q 350 50 350 70 L 350 140 Q 350 160 370 160 L 460 160"
+            />
+            <path
+              class="diagram-path-glow flow-right delay-2"
+              d="M 180 220 L 320 220 Q 340 220 340 230 L 340 240 Q 340 250 360 250 L 440 250"
+            />
+            <path
+              class="diagram-path-glow flow-right delay-3"
+              d="M 260 310 L 440 310"
+            />
+            <path
+              class="diagram-path-glow flow-right delay-4"
+              d="M 210 440 L 320 440 Q 340 440 340 420 L 340 390 Q 340 370 360 370 L 450 370"
+            />
+            <path
+              class="diagram-path-glow flow-right delay-5"
+              d="M 280 560 L 340 560 Q 360 560 360 540 L 360 490 Q 360 470 380 470 L 460 470"
+            />
+
+            <!-- RIGHT SIDE MAIN PATHS -->
+            <path
+              class="diagram-path"
+              d="M 900 48 L 840 48 Q 820 48 820 68 L 820 120 Q 820 140 800 140 L 730 140"
+            />
+            <path
+              class="diagram-path"
+              d="M 960 120 L 860 120 Q 840 120 840 140 L 840 180 Q 840 200 820 200 L 730 200"
+            />
+            <path
+              class="diagram-path"
+              d="M 900 468 L 840 468 Q 820 468 820 448 L 820 400 Q 820 380 800 380 L 730 380"
+            />
+            <path
+              class="diagram-path"
+              d="M 984 528 L 880 528 Q 860 528 860 500 L 860 450 Q 860 430 840 430 L 730 430"
+            />
+            <path
+              class="diagram-path"
+              d="M 864 576 L 820 576 Q 800 576 800 556 L 800 490 Q 800 470 780 470 L 730 470"
+            />
+
+            <!-- Glowing Animated Trails - Right -->
+            <path
+              class="diagram-path-glow flow-left delay-2"
+              d="M 900 48 L 840 48 Q 820 48 820 68 L 820 120 Q 820 140 800 140 L 730 140"
+            />
+            <path
+              class="diagram-path-glow flow-left delay-4"
+              d="M 960 120 L 860 120 Q 840 120 840 140 L 840 180 Q 840 200 820 200 L 730 200"
+            />
+            <path
+              class="diagram-path-glow flow-left delay-1"
+              d="M 900 468 L 840 468 Q 820 468 820 448 L 820 400 Q 820 380 800 380 L 730 380"
+            />
+            <path
+              class="diagram-path-glow flow-left delay-5"
+              d="M 984 528 L 880 528 Q 860 528 860 500 L 860 450 Q 860 430 840 430 L 730 430"
+            />
+            <path
+              class="diagram-path-glow flow-left delay-3"
+              d="M 864 576 L 820 576 Q 800 576 800 556 L 800 490 Q 800 470 780 470 L 730 470"
+            />
+          </svg>
+
+          <!-- Faded Background Features - desktop only -->
+          <div class="bg-faded-element desktop-only" style="top: 5%; left: 8%">
+            Deepgram ASR
+          </div>
+          <div class="bg-faded-element desktop-only" style="top: 22%; left: 5%">
+            ElevenLabs TTS
+          </div>
+          <div class="bg-faded-element desktop-only" style="top: 48%; left: 2%">
+            &lt; 500ms Latency
+          </div>
+          <div class="bg-faded-element desktop-only" style="top: 65%; left: 7%">
+            Local Numbers
+          </div>
+          <div
+            class="bg-faded-element desktop-only"
+            style="top: 78%; left: 12%"
+          >
+            Toll-Free &amp; SIP
+          </div>
+          <div class="bg-faded-element desktop-only" style="top: 92%; left: 8%">
+            Auto-Retries
+          </div>
+          <div
+            class="bg-faded-element desktop-only"
+            style="top: 95%; left: 20%"
+          >
+            Custom Voices
+          </div>
+
+          <div
+            class="bg-faded-element desktop-only"
+            style="top: 4%; right: 18%"
+          >
+            Salesforce
+          </div>
+          <div
+            class="bg-faded-element desktop-only"
+            style="top: 15%; right: 5%"
+          >
+            HubSpot
+          </div>
+          <div
+            class="bg-faded-element desktop-only"
+            style="top: 28%; right: 12%"
+          >
+            SMS Fallback
+          </div>
+          <div
+            class="bg-faded-element desktop-only"
+            style="top: 71%; right: 25%"
+          >
+            Agent Handoff
+          </div>
+          <div
+            class="bg-faded-element desktop-only"
+            style="top: 80%; right: 8%"
+          >
+            IVR Menus
+          </div>
+          <div
+            class="bg-faded-element desktop-only"
+            style="top: 90%; right: 20%"
+          >
+            Webhooks &amp; API
+          </div>
+          <div
+            class="bg-faded-element desktop-only"
+            style="top: 97%; right: 5%"
+          >
+            Live Transcripts
+          </div>
+
+          <!-- FOREGROUND NODES - LEFT -->
+          <div
+            class="feature-node animated delay-1 desktop-only"
+            style="top: 5%; left: 18.3%"
+          >
+            AI VOICE AGENTS
+          </div>
+          <div
+            class="feature-node animated delay-2 desktop-only"
+            style="top: 25%; left: 15%"
+          >
+            SMART ROUTING
+          </div>
+          <div
+            class="feature-node animated delay-3 desktop-only"
+            style="top: 45%; left: 21.6%"
+          >
+            PHONE NUMBERS
+          </div>
+          <div
+            class="feature-node animated delay-4 desktop-only"
+            style="top: 65%; left: 17.5%"
+          >
+            CAMPAIGN MGMT
+          </div>
+          <div
+            class="feature-node animated delay-5 desktop-only"
+            style="top: 83%; left: 23.3%"
+          >
+            VOICE CLONING
+          </div>
+
+          <!-- FOREGROUND NODES - RIGHT -->
+          <div
+            class="feature-node animated delay-2 desktop-only"
+            style="top: 5%; left: 75%"
+          >
+            CRM INTEGRATIONS
+          </div>
+          <div
+            class="feature-node animated delay-4 desktop-only"
+            style="top: 25%; left: 80%"
+          >
+            WHATSAPP AUTOMATION
+          </div>
+          <div
+            class="feature-node animated delay-1 desktop-only"
+            style="top: 45%; left: 75%"
+          >
+            LIVE CALL TRANSFER
+          </div>
+          <div
+            class="feature-node animated delay-5 desktop-only"
+            style="top: 63%; left: 81%"
+          >
+            POST-CALL ACTIONS
+          </div>
+          <div
+            class="feature-node animated delay-3 desktop-only"
+            style="top: 82%; left: 72%"
+          >
+            ANALYTICS &amp; MONITORING
+          </div>
+
+          <!-- Mobile Marquee Rows -->
+          <div
+            class="md:hidden absolute inset-0 flex flex-col justify-around py-6 overflow-hidden z-5 pointer-events-none"
+          >
+            <div class="overflow-hidden">
+              <div class="marquee-row marquee-left">
+                <span class="marquee-node">AI VOICE AGENTS</span
+                ><span class="marquee-node">SMART ROUTING</span
+                ><span class="marquee-node">PHONE NUMBERS</span
+                ><span class="marquee-node">CAMPAIGN MGMT</span
+                ><span class="marquee-node">VOICE CLONING</span
+                ><span class="marquee-node">AI VOICE AGENTS</span
+                ><span class="marquee-node">SMART ROUTING</span
+                ><span class="marquee-node">PHONE NUMBERS</span
+                ><span class="marquee-node">CAMPAIGN MGMT</span
+                ><span class="marquee-node">VOICE CLONING</span>
+              </div>
+            </div>
+            <div class="overflow-hidden">
+              <div class="marquee-row marquee-right">
+                <span class="marquee-node">CRM INTEGRATIONS</span
+                ><span class="marquee-node">WHATSAPP AUTOMATION</span
+                ><span class="marquee-node">LIVE CALL TRANSFER</span
+                ><span class="marquee-node">POST-CALL ACTIONS</span
+                ><span class="marquee-node">ANALYTICS & MONITORING</span
+                ><span class="marquee-node">CRM INTEGRATIONS</span
+                ><span class="marquee-node">WHATSAPP AUTOMATION</span
+                ><span class="marquee-node">LIVE CALL TRANSFER</span
+                ><span class="marquee-node">POST-CALL ACTIONS</span
+                ><span class="marquee-node">ANALYTICS & MONITORING</span>
+              </div>
+            </div>
+            <div class="overflow-hidden">
+              <div class="marquee-row marquee-left-slow">
+                <span class="marquee-node">VOICE CLONING</span
+                ><span class="marquee-node">PHONE NUMBERS</span
+                ><span class="marquee-node">ANALYTICS & MONITORING</span
+                ><span class="marquee-node">SMART ROUTING</span
+                ><span class="marquee-node">CRM INTEGRATIONS</span
+                ><span class="marquee-node">VOICE CLONING</span
+                ><span class="marquee-node">PHONE NUMBERS</span
+                ><span class="marquee-node">ANALYTICS & MONITORING</span
+                ><span class="marquee-node">SMART ROUTING</span
+                ><span class="marquee-node">CRM INTEGRATIONS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CENTRAL PHONE MOCKUP -->
+          <div
+            id="phone-container"
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[216px] md:w-[234px] h-[450px] rounded-[2.5rem] bg-gradient-to-b from-slate-200 via-slate-400 to-slate-300 p-[3px] shadow-[0_30px_60px_-15px_rgba(0,0,0,0.5),_0_0_0_1px_rgba(0,0,0,0.05)] cursor-pointer"
+            style="
+              transition:
+                transform 0.12s ease-out,
+                box-shadow 0.3s ease;
+            "
+          >
+            <!-- Physical Hardware Buttons -->
+            <div
+              class="absolute top-[80px] -left-[3px] w-[3px] h-6 bg-slate-300 rounded-l-md shadow-[inset_1px_0_1px_rgba(255,255,255,0.6)]"
+            ></div>
+            <div
+              class="absolute top-[120px] -left-[3px] w-[3px] h-10 bg-slate-300 rounded-l-md shadow-[inset_1px_0_1px_rgba(255,255,255,0.6)]"
+            ></div>
+            <div
+              class="absolute top-[170px] -left-[3px] w-[3px] h-10 bg-slate-300 rounded-l-md shadow-[inset_1px_0_1px_rgba(255,255,255,0.6)]"
+            ></div>
+            <div
+              class="absolute top-[130px] -right-[3px] w-[3px] h-12 bg-slate-300 rounded-r-md shadow-[inset_-1px_0_1px_rgba(255,255,255,0.6)]"
+            ></div>
+
+            <!-- Inner Black Glass Bezel -->
+            <div
+              class="w-full h-full bg-[#111111] rounded-[2.4rem] p-[7px] shadow-[inset_0_0_5px_rgba(0,0,0,1)] relative overflow-hidden flex flex-col items-center"
+            >
+              <!-- Inner Screen -->
+              <div
+                class="w-full h-full bg-[#0d1326] relative flex flex-col overflow-hidden rounded-[2rem]"
+              >
+                <!-- Screen Glass Glare/Reflection -->
+                <div
+                  class="absolute top-0 right-0 w-[150%] h-[100%] bg-gradient-to-tr from-transparent via-white/5 to-transparent transform -rotate-12 translate-x-1/4 -translate-y-1/4 pointer-events-none z-30"
+                ></div>
+
+                <!-- Top Status Bar Area -->
+                <div
+                  class="absolute top-0 w-full h-10 flex justify-between items-center px-5 z-40 text-white text-[11px] font-semibold pointer-events-none tracking-wide"
+                >
+                  <span class="mt-1">9:41</span>
+                  <div class="flex space-x-1.5 items-center mt-1">
+                    <svg
+                      class="w-3.5 h-3.5"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-2v-2h2v2zm0-4h-2V7h2v6z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-[16px] h-[16px]"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M15.5 14.5c0-2.8 2.2-5 5-5 .36 0 .71.04 1.05.11L23.64 7c-.45-.34-4.93-4-11.64-4C5.28 3 .81 6.66.36 7l11.63 14.49.01.01.01-.01 3.49-4.35V14.5z"
+                      />
+                    </svg>
+                    <div
+                      class="w-5 h-2.5 border border-white/80 rounded-[3px] p-[1px] relative flex items-center"
+                    >
+                      <div
+                        class="h-full bg-white rounded-[1.5px]"
+                        style="width: 80%"
+                      ></div>
+                      <div
+                        class="absolute -right-[2px] top-1/2 -translate-y-1/2 w-[2px] h-1 bg-white/80 rounded-r-[1.5px]"
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Realistic Dynamic Island -->
+                <div
+                  class="absolute top-2 left-1/2 transform -translate-x-1/2 w-[66px] h-[20px] bg-black rounded-full z-40 flex items-center px-1.5 justify-end shadow-[inset_0px_1px_2px_rgba(255,255,255,0.15)]"
+                >
+                  <div
+                    class="w-2 h-2 rounded-full bg-[#0a0a2a] flex items-center justify-center mr-0.5 shadow-[inset_0px_0px_3px_rgba(255,255,255,0.3)]"
+                  >
+                    <div
+                      class="w-1 h-1 rounded-full bg-blue-900/60 blur-[0.5px]"
+                    ></div>
+                  </div>
+                </div>
+
+                <!-- Background Mesh/Glow inside phone -->
+                <div
+                  class="absolute inset-0 z-0 opacity-40"
+                  style="
+                    background:
+                      radial-gradient(
+                        circle at top right,
+                        #3b82f6 0%,
+                        transparent 50%
+                      ),
+                      radial-gradient(
+                        circle at bottom left,
+                        #8b5cf6 0%,
+                        transparent 50%
+                      );
+                    mix-blend-mode: screen;
+                  "
+                ></div>
+
+                <!-- 1. DIALER UI SCREEN -->
+                <div
+                  id="dialer-screen"
+                  class="absolute inset-0 flex flex-col justify-end pb-4 z-20 transition-all duration-500 transform translate-y-0 opacity-100 pointer-events-auto"
+                >
+                  <div
+                    class="flex flex-col items-center justify-center pt-12 pb-1 px-3 text-center select-none pointer-events-none"
+                  >
+                    <span
+                      class="text-[9px] font-semibold uppercase tracking-[0.18em] text-blue-400 mb-0.5"
+                      >✦ Live Demo</span
+                    >
+                    <p
+                      class="text-white text-[11.5px] font-semibold leading-snug"
+                    >
+                      Try our agent now
+                    </p>
+                    <p
+                      class="text-slate-400 text-[9.5px] font-normal leading-tight mt-0.5"
+                    >
+                      Dial your number below
+                    </p>
+                  </div>
+
+                  <div
+                    class="h-10 flex items-center justify-center mb-2 px-2 mt-auto"
+                  >
+                    <input
+                      type="text"
+                      id="phone-display"
+                      class="w-full bg-transparent text-center text-white text-[20px] font-light tracking-wider focus:outline-none placeholder-slate-600 truncate"
+                      value="+91 "
+                      readonly
+                    />
+                  </div>
+
+                  <!-- Elegant Dialpad -->
+                  <div
+                    class="grid grid-cols-3 gap-y-2 gap-x-3 mb-4 mx-auto"
+                    id="dialpad"
+                  >
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[22px] leading-tight pt-0.5"
+                      onclick="pressDigit('1')"
+                    >
+                      1
+                    </button>
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[22px] leading-tight pt-0.5"
+                      onclick="pressDigit('2')"
+                    >
+                      2<span
+                        class="text-[6.5px] font-medium text-slate-400 mt-0 leading-none tracking-[0.15em]"
+                        >ABC</span
+                      >
+                    </button>
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[22px] leading-tight pt-0.5"
+                      onclick="pressDigit('3')"
+                    >
+                      3<span
+                        class="text-[6.5px] font-medium text-slate-400 mt-0 leading-none tracking-[0.15em]"
+                        >DEF</span
+                      >
+                    </button>
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[22px] leading-tight pt-0.5"
+                      onclick="pressDigit('4')"
+                    >
+                      4<span
+                        class="text-[6.5px] font-medium text-slate-400 mt-0 leading-none tracking-[0.15em]"
+                        >GHI</span
+                      >
+                    </button>
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[22px] leading-tight pt-0.5"
+                      onclick="pressDigit('5')"
+                    >
+                      5<span
+                        class="text-[6.5px] font-medium text-slate-400 mt-0 leading-none tracking-[0.15em]"
+                        >JKL</span
+                      >
+                    </button>
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[22px] leading-tight pt-0.5"
+                      onclick="pressDigit('6')"
+                    >
+                      6<span
+                        class="text-[6.5px] font-medium text-slate-400 mt-0 leading-none tracking-[0.15em]"
+                        >MNO</span
+                      >
+                    </button>
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[22px] leading-tight pt-0.5"
+                      onclick="pressDigit('7')"
+                    >
+                      7<span
+                        class="text-[6.5px] font-medium text-slate-400 mt-0 leading-none tracking-[0.15em]"
+                        >PQRS</span
+                      >
+                    </button>
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[22px] leading-tight pt-0.5"
+                      onclick="pressDigit('8')"
+                    >
+                      8<span
+                        class="text-[6.5px] font-medium text-slate-400 mt-0 leading-none tracking-[0.15em]"
+                        >TUV</span
+                      >
+                    </button>
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[22px] leading-tight pt-0.5"
+                      onclick="pressDigit('9')"
+                    >
+                      9<span
+                        class="text-[6.5px] font-medium text-slate-400 mt-0 leading-none tracking-[0.15em]"
+                        >WXYZ</span
+                      >
+                    </button>
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[28px] pt-1.5"
+                      onclick="pressDigit('*')"
+                    >
+                      *
+                    </button>
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[22px] leading-tight pt-0.5"
+                      onclick="pressDigit('0')"
+                    >
+                      0<span
+                        class="text-[6.5px] font-medium text-slate-400 mt-0 leading-none tracking-[0.15em]"
+                        >+</span
+                      >
+                    </button>
+                    <button
+                      class="dial-btn w-[46px] h-[46px] mx-auto rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white font-light transition-all flex flex-col items-center justify-center shadow-sm text-[22px] leading-tight pt-0.5"
+                      onclick="pressDigit('#')"
+                    >
+                      #
+                    </button>
+                  </div>
+
+                  <!-- Dialer Controls -->
+                  <div
+                    class="flex justify-between items-center px-4 w-full pb-0"
+                  >
+                    <div class="w-[50px]"></div>
+
+                    <!-- Premium Call Button -->
+                    <button
+                      onclick="startCall()"
+                      class="relative w-[56px] h-[56px] rounded-full bg-gradient-to-b from-[#34d399] to-[#059669] flex items-center justify-center text-white transition-all transform hover:scale-[1.03] active:scale-95 shadow-[0_10px_20px_rgba(16,185,129,0.3),inset_0_2px_4px_rgba(255,255,255,0.4)]"
+                    >
+                      <svg
+                        class="w-6 h-6"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"
+                        />
+                      </svg>
+                    </button>
+
+                    <!-- Backspace -->
+                    <button
+                      id="backspace-btn"
+                      onclick="backspaceDigit()"
+                      class="w-[50px] h-[50px] flex items-center justify-center text-slate-400 hover:text-white transition-all active:scale-90 opacity-0 pointer-events-none"
+                    >
+                      <svg
+                        class="w-6 h-6"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                        stroke-width="1.5"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M12 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2M3 12l6.414 6.414a2 2 0 001.414.586H19a2 2 0 002-2V7a2 2 0 00-2-2h-8.172a2 2 0 00-1.414.586L3 12z"
+                        ></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- 2. ACTIVE CALL SCREEN -->
+                <div
+                  id="call-screen"
+                  class="absolute inset-0 flex flex-col z-20 pt-16 pb-8 transition-all duration-500 transform translate-y-8 opacity-0 pointer-events-none"
+                >
+                  <!-- Main Call Content -->
+                  <div
+                    class="flex-grow flex flex-col items-center justify-center z-10 w-full mt-2"
+                  >
+                    <div class="relative w-20 h-20 mb-4">
+                      <div
+                        class="absolute inset-0 bg-blue-500 rounded-full animate-pulse-ring z-0"
+                      ></div>
+                      <div
+                        class="relative w-full h-full bg-gradient-to-br from-blue-600 to-indigo-600 rounded-full flex items-center justify-center border-[2px] border-[#0d1326] shadow-xl z-10"
+                      >
+                        <span
+                          class="text-white text-2xl font-extrabold tracking-tighter"
+                          >A</span
+                        >
+                      </div>
+                    </div>
+                    <h2
+                      class="text-lg font-semibold text-white tracking-wide mb-1"
+                    >
+                      AItelz Voice
+                    </h2>
+                    <p
+                      id="call-status"
+                      class="text-slate-300 font-medium mb-6 text-sm animate-pulse"
+                    >
+                      Connecting...
+                    </p>
+                    <div
+                      id="call-eq"
+                      class="flex items-end justify-center gap-[3px] h-8 mb-2 hidden"
+                      style="
+                        transform: scale(0.8);
+                        transform-origin: bottom center;
+                      "
+                    >
+                      <!-- EQ lines here when calling -->
+                      <div
+                        class="w-1.5 h-full bg-blue-500 rounded-full animate-eq eq-1 shadow-[0_0_8px_rgba(59,130,246,0.6)]"
+                      ></div>
+                      <div
+                        class="w-1.5 h-full bg-indigo-400 rounded-full animate-eq eq-2 shadow-[0_0_8px_rgba(129,140,248,0.6)]"
+                      ></div>
+                      <div
+                        class="w-2 h-full bg-white rounded-full animate-eq eq-3 shadow-[0_0_8px_rgba(255,255,255,0.8)]"
+                      ></div>
+                      <div
+                        class="w-1.5 h-full bg-blue-400 rounded-full animate-eq eq-4 shadow-[0_0_8px_rgba(96,165,250,0.6)]"
+                      ></div>
+                      <div
+                        class="w-1.5 h-full bg-indigo-400 rounded-full animate-eq eq-5 shadow-[0_0_8px_rgba(129,140,248,0.6)]"
+                      ></div>
+                    </div>
+                    <p
+                      id="call-agent-text"
+                      class="text-slate-400 text-[9px] uppercase tracking-[0.1em] font-semibold hidden"
+                    >
+                      Active Agent
+                    </p>
+                  </div>
+                  <!-- Call Controls -->
+                  <div
+                    class="w-full px-6 z-10 flex justify-between items-center mt-auto"
+                  >
+                    <button
+                      class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-all shadow-sm"
+                    >
+                      <svg
+                        class="w-4 h-4"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"
+                        ></path>
+                      </svg>
+                    </button>
+                    <button
+                      onclick="endCall()"
+                      class="relative w-[56px] h-[56px] rounded-full bg-gradient-to-b from-[#fb7185] to-[#e11d48] flex items-center justify-center text-white transition-all transform hover:scale-[1.03] active:scale-95 shadow-[0_10px_20px_rgba(225,29,72,0.3),inset_0_2px_4px_rgba(255,255,255,0.4)]"
+                    >
+                      <svg
+                        class="w-6 h-6"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                        stroke-width="2"
+                        style="transform: rotate(135deg)"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                        ></path>
+                      </svg>
+                    </button>
+                    <button
+                      class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-all shadow-sm"
+                    >
+                      <svg
+                        class="w-4 h-4"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5 10.5a2.5 2.5 0 00-2.5 2.5v.5a2.5 2.5 0 002.5 2.5h3l4 4v-13l-4 4H5z"
+                        ></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Bottom Home Screen Indicator -->
+                <div
+                  class="absolute bottom-2.5 left-1/2 transform -translate-x-1/2 w-15 h-1 bg-white/40 rounded-full z-40 backdrop-blur-sm shadow-sm"
+                  style="width: 60px"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Audio Sample Buttons -->
+        <!-- Just UI for display since we can't easily embed assets right now without the bundler, but we can structure it identically -->
+        <div
+          class="md:absolute md:bottom-6 md:right-6 relative mt-6 mx-auto md:mx-0 md:mt-0 z-[50] w-[320px] flex flex-col pb-6 md:pb-0"
+        >
+          <div
+            class="bg-white/95 backdrop-blur-md rounded-2xl p-4 shadow-[0_15px_30px_-10px_rgba(0,0,0,0.15)] border border-slate-100 flex flex-col"
+          >
+            <div class="flex justify-between items-center mb-3">
+              <h3 class="text-base font-bold text-slate-800 tracking-tight">
+                Voice Demos
+              </h3>
+              <div class="flex gap-1.5 hidden sm:flex">
+                <button
+                  class="w-6 h-6 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center hover:bg-slate-200 transition-colors"
+                >
+                  <svg
+                    class="w-3 h-3"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2.5"
+                      d="M15 19l-7-7 7-7"
+                    />
+                  </svg>
+                </button>
+                <button
+                  class="w-6 h-6 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center hover:bg-slate-200 transition-colors"
+                >
+                  <svg
+                    class="w-3 h-3"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2.5"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="flex justify-between items-center gap-1.5 mb-3 px-1">
+              <div class="flex flex-col items-center gap-1.5">
+                <button
+                  class="w-[42px] h-[42px] rounded-full flex items-center justify-center transition-all bg-[#f0f4ff] text-slate-500 hover:bg-[#e0e7ff] hover:text-slate-700"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="ml-0.5"
+                  >
+                    <path d="M8 5v14l11-7z" />
+                  </svg></button
+                ><span
+                  class="text-[10px] sm:text-[11px] font-medium leading-none text-slate-400"
+                  >Arushi</span
+                >
+              </div>
+              <div class="flex flex-col items-center gap-1.5">
+                <button
+                  class="w-[42px] h-[42px] rounded-full flex items-center justify-center transition-all bg-[#f0f4ff] text-slate-500 hover:bg-[#e0e7ff] hover:text-slate-700"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="ml-0.5"
+                  >
+                    <path d="M8 5v14l11-7z" />
+                  </svg></button
+                ><span
+                  class="text-[10px] sm:text-[11px] font-medium leading-none text-slate-400"
+                  >Imran</span
+                >
+              </div>
+              <div class="flex flex-col items-center gap-1.5">
+                <button
+                  class="w-[42px] h-[42px] rounded-full flex items-center justify-center transition-all bg-[#f0f4ff] text-slate-500 hover:bg-[#e0e7ff] hover:text-slate-700"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="ml-0.5"
+                  >
+                    <path d="M8 5v14l11-7z" />
+                  </svg></button
+                ><span
+                  class="text-[10px] sm:text-[11px] font-medium leading-none text-slate-400"
+                  >Neha</span
+                >
+              </div>
+              <div class="flex flex-col items-center gap-1.5">
+                <button
+                  class="w-[42px] h-[42px] rounded-full flex items-center justify-center transition-all bg-[#f0f4ff] text-slate-500 hover:bg-[#e0e7ff] hover:text-slate-700"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="ml-0.5"
+                  >
+                    <path d="M8 5v14l11-7z" />
+                  </svg></button
+                ><span
+                  class="text-[10px] sm:text-[11px] font-medium leading-none text-slate-400"
+                  >Riya</span
+                >
+              </div>
+              <div class="flex flex-col items-center gap-1.5">
+                <button
+                  class="w-[42px] h-[42px] rounded-full flex items-center justify-center transition-all bg-[#f0f4ff] text-slate-500 hover:bg-[#e0e7ff] hover:text-slate-700"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="ml-0.5"
+                  >
+                    <path d="M8 5v14l11-7z" />
+                  </svg></button
+                ><span
+                  class="text-[10px] sm:text-[11px] font-medium leading-none text-slate-400"
+                  >Vikram</span
+                >
+              </div>
+            </div>
+            <div
+              class="flex justify-between items-center mt-auto pt-2 border-t border-slate-100/80"
+            >
+              <span class="text-slate-500 text-[11px]">Select a voice</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <script>
+        // Phone Interactions
+        const phone = document.getElementById("phone-container");
+        phone.addEventListener("mousemove", (e) => {
+          const rect = phone.getBoundingClientRect();
+          const cx = rect.left + rect.width / 2;
+          const cy = rect.top + rect.height / 2;
+          const dx = (e.clientX - cx) / (rect.width / 2);
+          const dy = (e.clientY - cy) / (rect.height / 2);
+          const rotX = -dy * 16;
+          const rotY = dx * 12;
+          phone.style.transform = `translate(-50%, -50%) perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-8px)`;
+          phone.style.boxShadow = `0 50px 80px -15px rgba(0,0,0,0.5), 0 0 30px rgba(99,102,241,0.25)`;
+        });
+        phone.addEventListener("mouseleave", () => {
+          phone.style.transform = "translate(-50%, -50%)";
+          phone.style.boxShadow = "";
+        });
+
+        // Dialer Logic
+        const display = document.getElementById("phone-display");
+        const backspaceBtn = document.getElementById("backspace-btn");
+        let dialTimer = null;
+        let callSeconds = 0;
+
+        function updateBackspaceIcon() {
+          if (display.value.length > 4) {
+            backspaceBtn.classList.remove("opacity-0", "pointer-events-none");
+            backspaceBtn.classList.add("opacity-100", "pointer-events-auto");
+          } else {
+            backspaceBtn.classList.add("opacity-0", "pointer-events-none");
+            backspaceBtn.classList.remove("opacity-100", "pointer-events-auto");
+          }
+        }
+        function pressDigit(d) {
+          if (display.value.length < 15) {
+            display.value += d;
+            updateBackspaceIcon();
+          }
+        }
+        function backspaceDigit() {
+          if (display.value.length > 4) {
+            display.value = display.value.slice(0, -1);
+            updateBackspaceIcon();
+          }
+        }
+
+        const dialerScreen = document.getElementById("dialer-screen");
+        const callScreen = document.getElementById("call-screen");
+        const callStatus = document.getElementById("call-status");
+        const callEq = document.getElementById("call-eq");
+        const callAgentText = document.getElementById("call-agent-text");
+
+        function formatTime(totalSeconds) {
+          const min = Math.floor(totalSeconds / 60);
+          const sec = totalSeconds % 60;
+          return `${min.toString().padStart(2, "0")}:${sec.toString().padStart(2, "0")}`;
+        }
+
+        function startCall() {
+          const stripped = display.value.replace(/\s+/g, "");
+          if (stripped.length < 13) return; // Need at least +91 and 10 digits
+
+          // Show call connecting
+          dialerScreen.classList.remove(
+            "translate-y-0",
+            "opacity-100",
+            "pointer-events-auto",
+          );
+          dialerScreen.classList.add(
+            "-translate-y-8",
+            "opacity-0",
+            "pointer-events-none",
+          );
+
+          callScreen.classList.remove(
+            "translate-y-8",
+            "opacity-0",
+            "pointer-events-none",
+          );
+          callScreen.classList.add(
+            "translate-y-0",
+            "opacity-100",
+            "pointer-events-auto",
+          );
+
+          callStatus.innerText = "Connecting...";
+          callStatus.classList.add("animate-pulse");
+          callStatus.classList.remove("hidden");
+          callEq.classList.add("hidden");
+          callAgentText.classList.add("hidden");
+
+          // Simulate answering after 2 seconds
+          setTimeout(() => {
+            callStatus.classList.remove("animate-pulse");
+            callEq.classList.remove("hidden");
+            callAgentText.classList.remove("hidden");
+            callSeconds = 0;
+            callStatus.innerText = formatTime(callSeconds);
+            if (dialTimer) clearInterval(dialTimer);
+            dialTimer = setInterval(() => {
+              callSeconds++;
+              callStatus.innerText = formatTime(callSeconds);
+            }, 1000);
+          }, 2000);
+        }
+
+        function endCall() {
+          if (dialTimer) clearInterval(dialTimer);
+          callScreen.classList.remove(
+            "translate-y-0",
+            "opacity-100",
+            "pointer-events-auto",
+          );
+          callScreen.classList.add(
+            "translate-y-8",
+            "opacity-0",
+            "pointer-events-none",
+          );
+
+          dialerScreen.classList.remove(
+            "-translate-y-8",
+            "opacity-0",
+            "pointer-events-none",
+          );
+          dialerScreen.classList.add(
+            "translate-y-0",
+            "opacity-100",
+            "pointer-events-auto",
+          );
+        }
+      </script>
+
+      <section class="py-16 bg-white relative z-20">
+        <div class="max-w-[70rem] mx-auto px-6 text-center">
+          <p
+            class="text-sm font-bold text-gray-400 mb-8 uppercase tracking-widest"
+          >
+            Trusted by innovative teams worldwide
+          </p>
+          <div
+            class="flex flex-wrap justify-center items-center gap-10 md:gap-20 opacity-50 grayscale hover:grayscale-0 transition-all duration-500 mb-20"
+          >
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg"
+              alt="Google"
+              class="h-7 object-contain"
+            />
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"
+              alt="Amazon"
+              class="h-8 object-contain"
+            />
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg"
+              alt="IBM"
+              class="h-8 object-contain"
+            />
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+              alt="Microsoft"
+              class="h-7 object-contain"
+            />
+          </div>
+
+          <section class="media-showcase">
+            <div class="media-container">
+              <video class="showcase-video" autoplay loop muted playsinline>
+                <source
+                  src="/Robot_Makes_Calls_Cute_Gestures_Video.mp4"
+                  type="video/mp4"
+                />
+                Your browser does not support the video tag.
+              </video>
+              <div class="media-overlay">
+                <h2>Experience the Difference</h2>
+                <p>
+                  See how our AI handles calls compared to traditional methods
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="what-aitelz-covers" id="features">
+        <div class="section-container">
+          <h2
+            class="section-title"
+            style="opacity: 1; transform: translateY(0px)"
+          >
+            What AITELZ Covers
+          </h2>
+
+          <div class="covers-grid">
+            <div
+              class="cover-card glass-card-enhanced animate-fade-in-up"
+              style="
+                --card-bg: url(https://raw.githubusercontent.com/Rvjais/AItelz/main/src/assets/abstract_bg_1.png);
+                opacity: 1;
+                transform: translateY(0px);
+              "
+            >
+              <div class="cover-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+              </div>
+              <h3>Appointment Booking</h3>
+              <p>
+                Get instantly integrated with your calendar to book calls in
+                real-time.
+              </p>
+            </div>
+
+            <div
+              class="cover-card glass-card-enhanced animate-fade-in-up"
+              style="
+                --card-bg: url(https://raw.githubusercontent.com/Rvjais/AItelz/main/src/assets/abstract_bg_1.png);
+                opacity: 1;
+                transform: translateY(0px);
+              "
+            >
+              <div class="cover-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+              </div>
+              <h3>Global Connectivity</h3>
+              <p>
+                Provision numbers from India, USA, UK, and 50+ other countries.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="business-use-cases" id="use-cases">
+        <div class="section-container">
+          <div
+            class="use-cases-box shadow-xl animate-fade-in-up"
+            style="opacity: 1; transform: translateY(0px)"
+          >
+            <h3 class="use-cases-title">Perfect for Every Business Use Case</h3>
+
+            <div class="use-cases-grid">
+              <div
+                class="use-case-card animate-fade-in-up"
+                style="opacity: 1; transform: translateY(0px)"
+              >
+                <div class="use-case-icon">🎯</div>
+                <h4>Lead Generation</h4>
+                <p>AI-powered prospect qualification</p>
+                <div class="use-case-metric">
+                  <span>5x more qualified leads</span>
+                </div>
+              </div>
+              <div
+                class="use-case-card animate-fade-in-up"
+                style="opacity: 1; transform: translateY(0px)"
+              >
+                <div class="use-case-icon">🎧</div>
+                <h4>Customer Support</h4>
+                <p>24/7 automated customer service</p>
+                <div class="use-case-metric">
+                  <span>70% cost reduction</span>
+                </div>
+              </div>
+              <div
+                class="use-case-card animate-fade-in-up"
+                style="opacity: 1; transform: translateY(0px)"
+              >
+                <div class="use-case-icon">📅</div>
+                <h4>Appointment Booking</h4>
+                <p>Automated scheduling system</p>
+                <div class="use-case-metric">
+                  <span>90% booking accuracy</span>
+                </div>
+              </div>
+              <div
+                class="use-case-card animate-fade-in-up"
+                style="opacity: 1; transform: translateY(0px)"
+              >
+                <div class="use-case-icon">💼</div>
+                <h4>Sales Automation</h4>
+                <p>Automated sales calls and follow-ups</p>
+                <div class="use-case-metric">
+                  <span>300% conversion boost</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-cases-footer">
+              <p>
+                <span>Custom solutions available for enterprise clients.</span>
+                Contact us for business partnerships.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How To Get Started Section -->
+      <section class="how-to-get-started" id="get-started">
+        <div class="section-container">
+          <div
+            class="section-header animate-fade-in-up"
+            style="opacity: 1; transform: translateY(0px)"
+          >
+            <h2
+              class="section-title text-[40px] font-bold mb-4 font-heading tracking-tight"
+            >
+              How to Get Started
+            </h2>
+            <p class="section-subtitle text-[#64748b] text-[18px]">
+              Our simple 4-step process to go live with a human-like agent.
+            </p>
+          </div>
+
+          <div class="steps-wrapper">
+            <!-- SVG Connector Line -->
+            <div class="svg-container">
+              <svg viewBox="0 0 100 1000" preserveAspectRatio="none">
+                <path
+                  d="M50,0 C50,100 20,100 20,200 C20,300 80,300 80,450 C80,600 20,600 20,750 C20,900 80,900 80,1000"
+                  class="connector-path-bg"
+                ></path>
+                <path
+                  d="M50,0 C50,100 20,100 20,200 C20,300 80,300 80,450 C80,600 20,600 20,750 C20,900 80,900 80,1000"
+                  class="connector-path-fill scroll-path"
+                ></path>
+              </svg>
+            </div>
+
+            <div class="steps-list">
+              <div class="step-row left">
+                <div class="step-card step-card-anim">
+                  <div class="step-number">1</div>
+                  <div class="step-content">
+                    <h3>Share Basic Details</h3>
+                    <p>
+                      Tell us your industry and target country so we can
+                      provision the correct onboarding and compliance.
+                    </p>
+                  </div>
+                </div>
+                <div class="step-spacer"></div>
+              </div>
+
+              <div class="step-row right">
+                <div class="step-card step-card-anim">
+                  <div class="step-number">2</div>
+                  <div class="step-content">
+                    <h3>Send Knowledge Base</h3>
+                    <p>
+                      Fill in your voice for script, and up to 25 FAQ pairs. We
+                      can help you draft these if you don't have them ready.
+                    </p>
+                  </div>
+                </div>
+                <div class="step-spacer"></div>
+              </div>
+
+              <div class="step-row left">
+                <div class="step-card step-card-anim">
+                  <div class="step-number">3</div>
+                  <div class="step-content">
+                    <h3>Define Logic Flow</h3>
+                    <p>
+                      Outline your business logic, qualification or sales, and
+                      escalation path for complex queries.
+                    </p>
+                  </div>
+                </div>
+                <div class="step-spacer"></div>
+              </div>
+
+              <div class="step-row right">
+                <div class="step-card step-card-anim">
+                  <div class="step-number">4</div>
+                  <div class="step-content">
+                    <h3>Go Live in 48 Hours</h3>
+                    <p>
+                      We configure the agent, train it on your data, and hand
+                      over the number so you're live and active.
+                    </p>
+                  </div>
+                </div>
+                <div class="step-spacer"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Business Solution Section -->
+      <section class="business-solution" id="business-solution">
+        <div class="section-container">
+          <div
+            class="section-header animate-fade-in-up"
+            style="opacity: 1; transform: translateY(0px)"
+          >
+            <h2 class="section-title">
+              Everything You Need for AI Calling Success
+            </h2>
+            <p class="section-subtitle">
+              Complete AI calling platform with advanced voice technology,
+              customer management, and business automation
+            </p>
+          </div>
+
+          <div class="features-list">
+            <!-- Feature 1 -->
+            <div
+              class="feature-row animate-fade-in-up"
+              style="opacity: 1; transform: translateY(0px)"
+            >
+              <div class="feature-content">
+                <div class="feature-header">
+                  <div class="feature-icon bg-gradient-blue">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h3>AI Calling Platform</h3>
+                </div>
+                <p class="feature-desc">
+                  Complete AI-powered calling solution with advanced voice
+                  technology integration for automated customer interactions
+                </p>
+                <ul class="feature-bullets">
+                  <li>
+                    <div class="bullet-icon bg-gradient-blue">
+                      <span>✓</span>
+                    </div>
+                    <span>Advanced AI powered calls</span>
+                  </li>
+                  <li>
+                    <div class="bullet-icon bg-gradient-blue">
+                      <span>✓</span>
+                    </div>
+                    <span>Intelligent call routing and management</span>
+                  </li>
+                  <li>
+                    <div class="bullet-icon bg-gradient-blue">
+                      <span>✓</span>
+                    </div>
+                    <span>Real-time conversation analytics</span>
+                  </li>
+                  <li>
+                    <div class="bullet-icon bg-gradient-blue">
+                      <span>✓</span>
+                    </div>
+                    <span>Automated follow-up sequences</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="feature-visual">
+                <div class="video-wrapper">
+                  <video
+                    class="feature-video"
+                    autoplay
+                    loop
+                    muted
+                    playsinline
+                    poster="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop&crop=center"
+                  >
+                    <source
+                      src="https://raw.githubusercontent.com/Rvjais/AItelz/main/src/assets/campaign.mp4"
+                      type="video/mp4"
+                    />
+                  </video>
+                  <div class="video-overlay bg-gradient-blue-overlay"></div>
+                </div>
+                <div class="floating-icon bg-gradient-blue animate-float">
+                  <svg
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div
+              class="feature-row row-reverse animate-fade-in-up"
+              style="opacity: 1; transform: translateY(0px)"
+            >
+              <div class="feature-content">
+                <div class="feature-header">
+                  <div class="feature-icon bg-gradient-black">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+                      ></path>
+                      <circle cx="9" cy="7" r="4"></circle>
+                      <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                  </div>
+                  <h3>Customer Management</h3>
+                </div>
+                <p class="feature-desc">
+                  Comprehensive customer relationship management with AI-driven
+                  insights and automated workflows
+                </p>
+                <ul class="feature-bullets">
+                  <li>
+                    <div class="bullet-icon bg-gradient-black">
+                      <span>✓</span>
+                    </div>
+                    <span>Centralized customer database</span>
+                  </li>
+                  <li>
+                    <div class="bullet-icon bg-gradient-black">
+                      <span>✓</span>
+                    </div>
+                    <span>Automated lead qualification</span>
+                  </li>
+                  <li>
+                    <div class="bullet-icon bg-gradient-black">
+                      <span>✓</span>
+                    </div>
+                    <span>Customer journey tracking</span>
+                  </li>
+                  <li>
+                    <div class="bullet-icon bg-gradient-black">
+                      <span>✓</span>
+                    </div>
+                    <span>Personalized interaction history</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="feature-visual">
+                <div class="video-wrapper">
+                  <video
+                    class="feature-video"
+                    autoplay
+                    loop
+                    muted
+                    playsinline
+                    poster="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop&crop=center"
+                  >
+                    <source
+                      src="https://raw.githubusercontent.com/Rvjais/AItelz/main/src/assets/leads.mp4"
+                      type="video/mp4"
+                    />
+                  </video>
+                  <div class="video-overlay bg-gradient-black-overlay"></div>
+                </div>
+                <div
+                  class="floating-icon bg-gradient-black animate-float"
+                  style="animation-delay: 0.5s"
+                >
+                  <svg
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div
+              class="feature-row animate-fade-in-up"
+              style="opacity: 1; transform: translateY(0px)"
+            >
+              <div class="feature-content">
+                <div class="feature-header">
+                  <div class="feature-icon bg-gradient-mix">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <circle cx="12" cy="12" r="3"></circle>
+                      <path
+                        d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h3>Business Automation</h3>
+                </div>
+                <p class="feature-desc">
+                  Streamline your business processes with intelligent automation
+                  and seamless integrations
+                </p>
+                <ul class="feature-bullets">
+                  <li>
+                    <div class="bullet-icon bg-gradient-mix">
+                      <span>✓</span>
+                    </div>
+                    <span>CRM integrations (Zoho, HubSpot, Salesforce)</span>
+                  </li>
+                  <li>
+                    <div class="bullet-icon bg-gradient-mix">
+                      <span>✓</span>
+                    </div>
+                    <span>Automated appointment scheduling</span>
+                  </li>
+                  <li>
+                    <div class="bullet-icon bg-gradient-mix">
+                      <span>✓</span>
+                    </div>
+                    <span>Custom workflow builder</span>
+                  </li>
+                  <li>
+                    <div class="bullet-icon bg-gradient-mix">
+                      <span>✓</span>
+                    </div>
+                    <span>API integrations and webhooks</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="feature-visual">
+                <div class="video-wrapper">
+                  <video
+                    class="feature-video"
+                    autoplay
+                    loop
+                    muted
+                    playsinline
+                    poster="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop&crop=center"
+                  >
+                    <source
+                      src="https://raw.githubusercontent.com/Rvjais/AItelz/main/src/assets/automation.mp4"
+                      type="video/mp4"
+                    />
+                  </video>
+                  <div class="video-overlay bg-gradient-mix-overlay"></div>
+                </div>
+                <div
+                  class="floating-icon bg-gradient-mix animate-float"
+                  style="animation-delay: 1s"
+                >
+                  <svg
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path
+                      d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Value Props Grid -->
+          <div
+            class="value-props-section animate-fade-in-up"
+            style="opacity: 1; transform: translateY(0px)"
+          >
+            <h3 class="section-subtitle-focused">Complete Business Solution</h3>
+            <div class="props-grid">
+              <div
+                class="prop-card glass-card-enhanced animate-fade-in-up"
+                style="opacity: 1; transform: translateY(0px)"
+              >
+                <div class="prop-icon bg-gradient-blue">
+                  <svg
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <line x1="12" y1="1" x2="12" y2="23"></line>
+                    <path
+                      d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+                    ></path>
+                  </svg>
+                </div>
+                <h4>Cost Effective</h4>
+                <p>Reduce operational costs by up to 70%</p>
+              </div>
+
+              <div
+                class="prop-card glass-card-enhanced animate-fade-in-up"
+                style="
+                  opacity: 1;
+                  transform: translateY(0px);
+                  animation-delay: 0.1s;
+                "
+              >
+                <div class="prop-icon bg-gradient-black">
+                  <svg
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect
+                      x="1"
+                      y="4"
+                      width="22"
+                      height="16"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="1" y1="10" x2="23" y2="10"></line>
+                  </svg>
+                </div>
+                <h4>Easy Billing</h4>
+                <p>Transparent pricing with flexible plans</p>
+              </div>
+
+              <div
+                class="prop-card glass-card-enhanced animate-fade-in-up"
+                style="
+                  opacity: 1;
+                  transform: translateY(0px);
+                  animation-delay: 0.2s;
+                "
+              >
+                <div class="prop-icon bg-gradient-mix">
+                  <svg
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"
+                    ></path>
+                    <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                    <line x1="12" y1="19" x2="12" y2="23"></line>
+                    <line x1="8" y1="23" x2="16" y2="23"></line>
+                  </svg>
+                </div>
+                <h4>Voice Cloning</h4>
+                <p>Create custom AI voices for your brand</p>
+              </div>
+
+              <div
+                class="prop-card glass-card-enhanced animate-fade-in-up"
+                style="
+                  opacity: 1;
+                  transform: translateY(0px);
+                  animation-delay: 0.3s;
+                "
+              >
+                <div class="prop-icon bg-gradient-black">
+                  <svg
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                  </svg>
+                </div>
+                <h4>Lead Generation</h4>
+                <p>AI-powered prospect identification</p>
+              </div>
+
+              <div
+                class="prop-card glass-card-enhanced animate-fade-in-up"
+                style="
+                  opacity: 1;
+                  transform: translateY(0px);
+                  animation-delay: 0.4s;
+                "
+              >
+                <div class="prop-icon bg-gradient-blue">
+                  <svg
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"
+                    ></path>
+                    <line x1="12" y1="9" x2="12" y2="13"></line>
+                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                  </svg>
+                </div>
+                <h4>Analytics Dashboard</h4>
+                <p>Comprehensive reporting and insights</p>
+              </div>
+
+              <div
+                class="prop-card glass-card-enhanced animate-fade-in-up"
+                style="
+                  opacity: 1;
+                  transform: translateY(0px);
+                  animation-delay: 0.5s;
+                "
+              >
+                <div class="prop-icon bg-gradient-mix">
+                  <svg
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+                    ></path>
+                  </svg>
+                </div>
+                <h4>Enterprise Security</h4>
+                <p>Bank-grade security and compliance</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA Box -->
+          <div
+            class="cta-box glass-card-enhanced animate-fade-in-up"
+            style="opacity: 1; transform: translateY(0px)"
+          >
+            <h3>Transform Your Business Operations 🚀</h3>
+            <p>
+              Join hundreds of businesses already using AItelZ to automate their
+              calling processes and boost productivity.
+            </p>
+
+            <div class="stats-grid">
+              <div class="stat-item glass-card-enhanced">
+                <span>70% Cost Reduction</span>
+              </div>
+              <div class="stat-item glass-card-enhanced">
+                <span>24/7 Availability</span>
+              </div>
+              <div class="stat-item glass-card-enhanced">
+                <span>5x Faster Response</span>
+              </div>
+              <div class="stat-item glass-card-enhanced">
+                <span>Unlimited Scale</span>
+              </div>
+            </div>
+
+            <button
+              class="cta-action-btn hover-scale pulse-glow"
+              onclick="
+                window.open(
+                  'https://wa.me/919648165493?text=Hello%20AItelz%20im%20intrested%20i%20the%20voice%20chatbot',
+                  '_blank',
+                )
+              "
+            >
+              Start Your Free Trial
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="setup-steps" class="ss-section">
+        <div class="ss-container">
+          <div
+            class="ss-header animate-fade-in-up"
+            style="opacity: 1; transform: translateY(0px)"
+          >
+            <h2 class="ss-title">
+              Get Started with AI Calling in 5 Simple Steps
+            </h2>
+            <p class="ss-subtitle">
+              From signup to your first automated call - complete setup in under
+              40 minutes
+            </p>
+            <div class="ss-time-indicator">
+              <svg
+                stroke="currentColor"
+                fill="none"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>Total Setup Time: ~37 minutes</span>
+            </div>
+          </div>
+
+          <div class="ss-desktop-layout interactive-setup-container">
+            <div class="ss-steps-list">
+              <!-- Step 1 -->
+              <div
+                class="ss-step-card ss-active animate-fade-in-up"
+                onclick="activateStep(1)"
+                style="opacity: 1; transform: translateY(0px)"
+              >
+                <div class="ss-step-card-inner">
+                  <div class="ss-step-icon ss-icon-active" id="icon-1">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </div>
+                  <div class="ss-step-text">
+                    <div class="ss-step-title-row">
+                      <h3>Step 1: Create Your Account</h3>
+                      <span class="ss-step-time">2 minutes</span>
+                    </div>
+                    <p>
+                      Sign up and get instant access to your AI calling
+                      dashboard
+                    </p>
+                  </div>
+                  <div class="ss-step-arrow">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <!-- Step 2 -->
+              <div
+                class="ss-step-card animate-fade-in-up"
+                onclick="activateStep(2)"
+                style="opacity: 1; transform: translateY(0px)"
+              >
+                <div class="ss-step-card-inner">
+                  <div class="ss-step-icon ss-icon-inactive" id="icon-2">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div class="ss-step-text">
+                    <div class="ss-step-title-row">
+                      <h3>Step 2: Setup Phone Numbers</h3>
+                      <span class="ss-step-time">10 minutes</span>
+                    </div>
+                    <p>
+                      Configure your business phone numbers and call routing
+                    </p>
+                  </div>
+                  <div class="ss-step-arrow">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <!-- Step 3 -->
+              <div
+                class="ss-step-card animate-fade-in-up"
+                onclick="activateStep(3)"
+                style="opacity: 1; transform: translateY(0px)"
+              >
+                <div class="ss-step-card-inner">
+                  <div class="ss-step-icon ss-icon-inactive" id="icon-3">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <circle cx="12" cy="12" r="3"></circle>
+                      <path
+                        d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div class="ss-step-text">
+                    <div class="ss-step-title-row">
+                      <h3>Step 3: Configure AI Agents</h3>
+                      <span class="ss-step-time">15 minutes</span>
+                    </div>
+                    <p>
+                      Set up your AI calling agents with custom scripts and
+                      workflows
+                    </p>
+                  </div>
+                  <div class="ss-step-arrow">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <!-- Step 4 -->
+              <div
+                class="ss-step-card animate-fade-in-up"
+                onclick="activateStep(4)"
+                style="opacity: 1; transform: translateY(0px)"
+              >
+                <div class="ss-step-card-inner">
+                  <div class="ss-step-icon ss-icon-inactive" id="icon-4">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+                      ></path>
+                      <circle cx="9" cy="7" r="4"></circle>
+                      <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                  </div>
+                  <div class="ss-step-text">
+                    <div class="ss-step-title-row">
+                      <h3>Step 4: Import Your Contacts</h3>
+                      <span class="ss-step-time">5 minutes</span>
+                    </div>
+                    <p>
+                      Upload your customer database and organize calling
+                      campaigns
+                    </p>
+                  </div>
+                  <div class="ss-step-arrow">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <!-- Step 5 -->
+              <div
+                class="ss-step-card animate-fade-in-up"
+                onclick="activateStep(5)"
+                style="opacity: 1; transform: translateY(0px)"
+              >
+                <div class="ss-step-card-inner">
+                  <div class="ss-step-icon ss-icon-inactive" id="icon-5">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                  </div>
+                  <div class="ss-step-text">
+                    <div class="ss-step-title-row">
+                      <h3>Step 5: Launch Your Campaigns</h3>
+                      <span class="ss-step-time">5 minutes</span>
+                    </div>
+                    <p>
+                      Go live with your AI calling campaigns and start
+                      automating
+                    </p>
+                  </div>
+                  <div class="ss-step-arrow">
+                    <svg
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ss-detail-panel">
+              <div class="ss-detail-card">
+                <div class="ss-detail-image">
+                  <img
+                    id="detail-img"
+                    src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=400&fit=crop&crop=center"
+                    alt="Create Your Account"
+                  />
+                  <div class="ss-detail-image-overlay"></div>
+                </div>
+                <div class="ss-detail-content">
+                  <div class="ss-detail-header">
+                    <div class="ss-detail-icon" id="detail-icon">
+                      <svg
+                        stroke="currentColor"
+                        fill="none"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"
+                        ></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                      </svg>
+                    </div>
+                    <div>
+                      <h3 id="detail-title">Create Your Account</h3>
+                      <p id="detail-desc">
+                        Sign up and get instant access to your AI calling
+                        dashboard
+                      </p>
+                    </div>
+                  </div>
+                  <ul class="ss-detail-bullets" id="detail-bullets">
+                    <li>
+                      <div class="ss-bullet-check">
+                        <svg
+                          stroke="currentColor"
+                          fill="none"
+                          stroke-width="2"
+                          viewBox="0 0 24 24"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                      </div>
+                      <span
+                        >Create your business account with company details</span
+                      >
+                    </li>
+                    <li>
+                      <div class="ss-bullet-check">
+                        <svg
+                          stroke="currentColor"
+                          fill="none"
+                          stroke-width="2"
+                          viewBox="0 0 24 24"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                      </div>
+                      <span>Choose your subscription plan</span>
+                    </li>
+                    <li>
+                      <div class="ss-bullet-check">
+                        <svg
+                          stroke="currentColor"
+                          fill="none"
+                          stroke-width="2"
+                          viewBox="0 0 24 24"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                      </div>
+                      <span
+                        >Access your personalized dashboard immediately</span
+                      >
+                    </li>
+                    <li>
+                      <div class="ss-bullet-check">
+                        <svg
+                          stroke="currentColor"
+                          fill="none"
+                          stroke-width="2"
+                          viewBox="0 0 24 24"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                      </div>
+                      <span>Start with our comprehensive onboarding guide</span>
+                    </li>
+                  </ul>
+                  <div class="ss-detail-footer">
+                    <span class="ss-detail-time" id="detail-time"
+                      >Estimated time: 2 minutes</span
+                    >
+                    <button
+                      class="ss-detail-btn"
+                      onclick="
+                        window.open(
+                          'https://wa.me/919648165493?text=Hello%20AItelz%20im%20intrested%20i%20the%20voice%20chatbot',
+                          '_blank',
+                        )
+                      "
+                    >
+                      <svg
+                        stroke="currentColor"
+                        fill="none"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <polygon
+                          points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+                        ></polygon>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="ss-cta-wrapper animate-fade-in-up"
+            style="opacity: 1; transform: translateY(0px)"
+          >
+            <div class="ss-cta-banner">
+              <h3>Ready to Automate Your Business Calls?</h3>
+              <p>
+                Join hundreds of businesses already using AItelZ to automate
+                their calling processes and boost productivity!
+              </p>
+              <button
+                class="ss-cta-btn"
+                onclick="
+                  window.open(
+                    'https://wa.me/919648165493?text=Hello%20AItelz%20im%20intrested%20i%20the%20voice%20chatbot',
+                    '_blank',
+                  )
+                "
+              >
+                <span>Start Free Trial</span>
+                <svg
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <polygon
+                    points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+                  ></polygon>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Pricing Section -->
+      <section
+        id="pricing"
+        class="py-24 relative z-10 w-full bg-[#f8fafc]"
+        style="
+          background-image:
+            linear-gradient(#e2e8f0 1px, transparent 1px),
+            linear-gradient(90deg, #e2e8f0 1px, transparent 1px);
+          background-size: 50px 50px;
+        "
+      >
+        <div class="max-w-[1200px] mx-auto px-6">
+          <div class="text-center mb-12">
+            <h2
+              class="text-4xl md:text-5xl font-bold text-[#0f172a] mb-4 tracking-tight"
+            >
+              Transparent Pricing
+            </h2>
+            <p class="text-[#64748b] text-lg font-medium">
+              Choose the plan that fits your business scale.
+            </p>
+          </div>
+
+          <!-- Pricing Toggle -->
+          <div class="flex justify-center items-center gap-4 mb-[4rem]">
+            <span
+              class="text-[15px] font-semibold text-[#1a202c]"
+              id="monthly-label"
+              >Monthly</span
+            >
+            <div
+              id="pricing-switch"
+              class="w-[52px] h-7 bg-slate-200 rounded-full p-1 cursor-pointer transition-colors relative flex items-center shadow-inner"
+              onclick="togglePricing()"
+            >
+              <div
+                id="toggle-handle"
+                class="w-5 h-5 bg-white rounded-full shadow-sm transform transition-transform duration-300 translate-x-0"
+              ></div>
+            </div>
+            <span
+              class="text-[15px] font-medium text-[#a0aec0]"
+              id="annual-label"
+              >Annually</span
+            >
+          </div>
+
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16"
+          >
+            <!-- Pilot Plan -->
+            <div
+              class="bg-[#1a1c23] rounded-3xl p-8 text-white relative flex flex-col shadow-xl"
+            >
+              <h3 class="text-lg font-medium text-slate-300 mb-4">
+                1-Week Live Pilot
+              </h3>
+              <div class="flex items-baseline mb-6">
+                <span class="text-4xl font-bold tracking-tight">₹5,000</span>
+                <span class="text-slate-400 ml-2 text-sm">+ taxes</span>
+              </div>
+              <ul class="space-y-4 text-sm text-slate-300 mb-8 flex-grow">
+                <li class="flex items-start gap-3">
+                  <i class="ri-check-line text-blue-500 text-lg"></i> Private
+                  Knowledge Base
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="ri-check-line text-blue-500 text-lg"></i> Train on
+                  Top 25 FAQs
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="ri-check-line text-blue-500 text-lg"></i> Overall
+                  testing (1 week)
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="ri-check-line text-blue-500 text-lg"></i> Full
+                  transcripts & call logs
+                </li>
+              </ul>
+              <button
+                class="w-full py-3 bg-blue-500/20 text-blue-400 hover:bg-blue-500 hover:text-white rounded-full font-medium transition-all"
+                onclick="window.open('https://wa.me/919648165493', '_blank')"
+              >
+                Start Your Pilot Today
+              </button>
+            </div>
+
+            <!-- Small Plan -->
+            <div
+              class="bg-[#1a1c23] rounded-3xl p-8 text-white relative flex flex-col shadow-xl"
+            >
+              <h3 class="text-lg font-medium text-slate-300 mb-4">Small</h3>
+              <div class="flex items-baseline mb-6">
+                <span class="text-[2.25rem] font-bold tracking-tight"
+                  >₹<span class="price-val" data-monthly="19999"
+                    >19,999</span
+                  ></span
+                >
+                <span class="text-slate-400 ml-1 text-sm period">/month</span>
+              </div>
+              <div
+                class="border-t border-slate-700/50 pt-6 mb-8 flex-grow space-y-4"
+              >
+                <div class="flex justify-between items-center">
+                  <span class="font-bold text-lg">2,000</span
+                  ><span class="text-slate-400 text-sm">minutes</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="font-bold text-lg">10</span
+                  ><span class="text-slate-400 text-sm">concurrent calls</span>
+                </div>
+              </div>
+              <button
+                class="w-full py-3 bg-blue-600 hover:bg-blue-500 text-white rounded-full font-medium transition-colors shadow-[0_0_15px_rgba(37,99,235,0.4)]"
+                onclick="window.open('https://wa.me/919648165493', '_blank')"
+              >
+                Select Plan
+              </button>
+            </div>
+
+            <!-- Medium Plan -->
+            <div
+              class="bg-[#1a1c23] rounded-3xl p-8 text-white relative flex flex-col shadow-[0_15px_40px_rgba(15,23,42,0.4)] transform md:-translate-y-2 border border-slate-700"
+            >
+              <div
+                class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#1e293b] text-blue-300 text-[10px] font-bold px-4 py-1.5 rounded-full border border-slate-600 tracking-wider uppercase shadow-md whitespace-nowrap"
+              >
+                MOST POPULAR
+              </div>
+              <h3 class="text-lg font-medium text-slate-300 mb-4 mt-2">
+                Medium
+              </h3>
+              <div class="flex items-baseline mb-6">
+                <span class="text-[2.25rem] font-bold tracking-tight"
+                  >₹<span class="price-val" data-monthly="69999"
+                    >69,999</span
+                  ></span
+                >
+                <span class="text-slate-400 ml-1 text-sm period">/month</span>
+              </div>
+              <div
+                class="border-t border-slate-700/50 pt-6 mb-8 flex-grow space-y-4"
+              >
+                <div class="flex justify-between items-center">
+                  <span class="font-bold text-lg">10,000</span
+                  ><span class="text-slate-400 text-sm">minutes</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="font-bold text-lg">20</span
+                  ><span class="text-slate-400 text-sm">concurrent calls</span>
+                </div>
+              </div>
+              <button
+                class="w-full py-3 bg-blue-600 hover:bg-blue-500 text-white rounded-full font-medium transition-colors shadow-[0_0_15px_rgba(37,99,235,0.4)]"
+                onclick="window.open('https://wa.me/919648165493', '_blank')"
+              >
+                Select Plan
+              </button>
+            </div>
+
+            <!-- Large Plan -->
+            <div
+              class="bg-[#1a1c23] rounded-3xl p-8 text-white relative flex flex-col shadow-xl"
+            >
+              <h3 class="text-lg font-medium text-slate-300 mb-4">Large</h3>
+              <div class="flex items-baseline mb-6">
+                <span class="text-[2.25rem] font-bold tracking-tight"
+                  >₹<span class="price-val" data-monthly="199999"
+                    >1,99,999</span
+                  ></span
+                >
+                <span class="text-slate-400 ml-1 text-sm period">/month</span>
+              </div>
+              <div
+                class="border-t border-slate-700/50 pt-6 mb-8 flex-grow space-y-4"
+              >
+                <div class="flex justify-between items-center">
+                  <span class="font-bold text-lg">35,000</span
+                  ><span class="text-slate-400 text-sm">minutes</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="font-bold text-lg">50</span
+                  ><span class="text-slate-400 text-sm">concurrent calls</span>
+                </div>
+              </div>
+              <button
+                class="w-full py-3 bg-blue-600 hover:bg-blue-500 text-white rounded-full font-medium transition-colors shadow-[0_0_15px_rgba(37,99,235,0.4)]"
+                onclick="window.open('https://wa.me/919648165493', '_blank')"
+              >
+                Select Plan
+              </button>
+            </div>
+          </div>
+
+          <div class="text-center">
+            <p
+              class="text-xs font-bold text-slate-500 tracking-widest uppercase mb-6"
+            >
+              ALL PLANS INCLUDE
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+              <div
+                class="bg-white px-5 py-2.5 rounded-full border border-slate-200 text-sm font-medium text-slate-600 flex items-center gap-2 shadow-sm"
+              >
+                <i class="ri-check-line text-green-500 text-lg"></i> Transcripts
+                & Recordings
+              </div>
+              <div
+                class="bg-white px-5 py-2.5 rounded-full border border-slate-200 text-sm font-medium text-slate-600 flex items-center gap-2 shadow-sm"
+              >
+                <i class="ri-check-line text-green-500 text-lg"></i> Usage
+                Reports
+              </div>
+              <div
+                class="bg-white px-5 py-2.5 rounded-full border border-slate-200 text-sm font-medium text-slate-600 flex items-center gap-2 shadow-sm"
+              >
+                <i class="ri-check-line text-green-500 text-lg"></i> 24/7
+                Support
+              </div>
+              <div
+                class="bg-white px-5 py-2.5 rounded-full border border-slate-200 text-sm font-medium text-slate-600 flex items-center gap-2 shadow-sm"
+              >
+                <i class="ri-check-line text-green-500 text-lg"></i> Calendar
+                Integration
+              </div>
+              <div
+                class="bg-white px-5 py-2.5 rounded-full border border-slate-200 text-sm font-medium text-slate-600 flex items-center gap-2 shadow-sm"
+              >
+                <i class="ri-check-line text-green-500 text-lg"></i> Custom
+                Voice Training
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- New ROI Section -->
+      <section
+        id="roi"
+        class="py-24 bg-[#f8fafc] relative z-10 w-full"
+        style="
+          background-image:
+            linear-gradient(#e2e8f0 1px, transparent 1px),
+            linear-gradient(90deg, #e2e8f0 1px, transparent 1px);
+          background-size: 50px 50px;
+        "
+      >
+        <div class="max-w-[1000px] mx-auto px-6">
+          <div class="text-center mb-12">
+            <h2
+              class="text-4xl md:text-5xl font-bold text-[#0f172a] mb-4 tracking-tight"
+            >
+              Cost Comparison & ROI
+            </h2>
+            <p class="text-[#64748b] text-lg font-medium">
+              Why businesses are switching from manual staffing to AI.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+            <div
+              class="bg-[#f1f5f9] border border-slate-200 rounded-3xl p-8 md:p-10 relative"
+            >
+              <div class="text-slate-400 mb-4">
+                <i class="ri-user-fill text-3xl"></i>
+              </div>
+              <h3 class="text-xl font-bold text-slate-800 mb-1">
+                Traditional Human Agent
+              </h3>
+              <p class="text-slate-500 text-sm mb-4">Avg. Cost Per Month</p>
+              <div
+                class="text-3xl font-extrabold text-slate-800 tracking-tight mb-2"
+              >
+                ₹35k - ₹60k
+              </div>
+              <p class="text-slate-500 text-sm mb-6">$3,000 - $4,500+</p>
+              <span
+                class="inline-block bg-white border border-slate-200 text-slate-500 text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider mb-8"
+                >HIGH OVERHEADS</span
+              >
+              <ul class="space-y-4 text-sm text-slate-500 font-medium">
+                <li class="flex items-start gap-3">
+                  <i class="ri-close-line text-slate-400 text-lg"></i> Coverage
+                  limited to 8-9 hours
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="ri-close-line text-slate-400 text-lg"></i> Initial
+                  heavy operational overheads
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="ri-close-line text-slate-400 text-lg"></i> Hiring &
+                  training overheads
+                </li>
+              </ul>
+            </div>
+
+            <div
+              class="bg-white border border-blue-100 rounded-3xl p-8 md:p-10 relative shadow-[0_20px_50px_rgba(37,99,235,0.06)]"
+            >
+              <div class="text-blue-500 mb-4">
+                <i class="ri-message-3-line text-4xl"></i>
+              </div>
+              <h3 class="text-xl font-bold text-slate-800 mb-1">
+                AITELZ.com AI Agent
+              </h3>
+              <p class="text-slate-500 text-sm mb-4">Avg. Cost Per Month</p>
+              <div
+                class="text-3xl font-extrabold text-slate-800 tracking-tight mb-2"
+              >
+                ₹19,999
+              </div>
+              <p class="text-slate-500 text-sm mb-6">$999</p>
+              <span
+                class="inline-block bg-blue-600 text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider mb-8 shadow-sm"
+                >LOW OVERHEADS</span
+              >
+              <ul class="space-y-4 text-sm text-slate-600 font-medium">
+                <li class="flex items-start gap-3">
+                  <i class="ri-check-line text-blue-500 text-lg"></i> 24/7
+                  Coverage included
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="ri-check-line text-blue-500 text-lg"></i> Pay only
+                  for actual utilization - not idle time
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="ri-check-line text-blue-500 text-lg"></i> Instant
+                  scaling to campaigns
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-24">
+            <div
+              class="bg-white border border-slate-100 rounded-2xl p-6 text-center shadow-sm"
+            >
+              <div class="text-blue-500 mb-2">
+                <i class="ri-bar-chart-box-line text-2xl"></i>
+              </div>
+              <h4 class="font-bold text-slate-800 mb-1">70% Cost Reduction</h4>
+              <p class="text-xs text-slate-500">
+                Save up to 70% on your operational costs.
+              </p>
+            </div>
+            <div
+              class="bg-white border border-slate-100 rounded-2xl p-6 text-center shadow-sm"
+            >
+              <div class="text-blue-500 mb-2">
+                <i class="ri-time-line text-2xl"></i>
+              </div>
+              <h4 class="font-bold text-slate-800 mb-1">24/7 Coverage</h4>
+              <p class="text-xs text-slate-500">
+                Provide round-the-clock service to your customers.
+              </p>
+            </div>
+            <div
+              class="bg-white border border-slate-100 rounded-2xl p-6 text-center shadow-sm"
+            >
+              <div class="text-blue-500 mb-2">
+                <i class="ri-speed-up-line text-2xl"></i>
+              </div>
+              <h4 class="font-bold text-slate-800 mb-1">Reduced Leadtime</h4>
+              <p class="text-xs text-slate-500">
+                Go live in 48 hours with minimal setup.
+              </p>
+            </div>
+          </div>
+
+          <!-- ROI Calculator -->
+          <div
+            class="bg-white rounded-[2rem] shadow-[0_20px_60px_rgba(0,0,0,0.06)] border border-slate-100 p-8 md:p-12 max-w-4xl mx-auto"
+          >
+            <div class="text-center mb-10">
+              <h3 class="text-2xl font-bold text-slate-800 mb-2">
+                Calculate Your ROI
+              </h3>
+              <p class="text-slate-500">
+                See how much you can save by switching to Aitelz.
+              </p>
+            </div>
+
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 gap-12 text-left items-center"
+            >
+              <div class="flex flex-col gap-10">
+                <div>
+                  <div
+                    class="flex justify-between items-center text-sm font-bold text-slate-700 mb-4"
+                  >
+                    <span>Number of Agents</span>
+                    <div
+                      class="bg-slate-100 px-3 py-1 rounded-md text-slate-800 shadow-inner"
+                      id="roi-agent-display"
+                    >
+                      5
+                    </div>
+                  </div>
+                  <input
+                    type="range"
+                    min="1"
+                    max="50"
+                    value="5"
+                    id="roi-agent-slider"
+                    class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer outline-none"
+                  />
+                  <div
+                    class="flex justify-between text-xs font-medium text-slate-400 mt-3"
+                  >
+                    <span>1</span><span>50</span>
+                  </div>
+                </div>
+
+                <div>
+                  <div
+                    class="flex justify-between items-center text-sm font-bold text-slate-700 mb-4"
+                  >
+                    <span>Avg. Monthly Salary per Agent</span>
+                    <div
+                      class="bg-slate-100 px-3 py-1 rounded-md text-slate-800 shadow-inner"
+                      id="roi-salary-display"
+                    >
+                      ₹25,000
+                    </div>
+                  </div>
+                  <input
+                    type="range"
+                    min="12000"
+                    max="100000"
+                    step="1000"
+                    value="25000"
+                    id="roi-salary-slider"
+                    class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer outline-none"
+                  />
+                  <div
+                    class="flex justify-between text-xs font-medium text-slate-400 mt-3"
+                  >
+                    <span>12k</span><span>1L</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-4">
+                <div
+                  class="bg-[#f8fafc] rounded-2xl p-6 border border-slate-200"
+                >
+                  <p
+                    class="text-[11px] font-bold text-slate-500 tracking-wider mb-2 uppercase"
+                  >
+                    Monthly Savings
+                  </p>
+                  <p
+                    class="text-[28px] font-extrabold text-slate-800 tracking-tight"
+                    id="roi-monthly-result"
+                  >
+                    ₹1,05,001
+                  </p>
+                </div>
+
+                <div
+                  class="bg-[#111827] rounded-2xl p-6 text-white shadow-xl relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 w-32 h-32 bg-blue-500/10 rounded-full blur-2xl transform translate-x-10 -translate-y-10"
+                  ></div>
+
+                  <p
+                    class="text-[11px] font-bold text-slate-400 tracking-wider mb-2 uppercase"
+                  >
+                    Yearly Savings
+                  </p>
+                  <p
+                    class="text-[32px] font-extrabold text-blue-400 tracking-tight mb-1"
+                    id="roi-yearly-result"
+                  >
+                    ₹12,80,011
+                  </p>
+                  <p class="text-sm text-slate-300 mb-6 font-medium">
+                    That's huge! 🚀
+                  </p>
+
+                  <div class="w-full h-px bg-slate-700 mb-5"></div>
+
+                  <div class="flex justify-between items-center text-sm mb-3">
+                    <span class="text-slate-400 font-medium"
+                      >Operational Savings</span
+                    >
+                    <span class="text-white font-bold" id="operational-savings"
+                      >₹12,60,012</span
+                    >
+                  </div>
+                  <div class="flex justify-between items-center text-sm mb-4">
+                    <span class="text-slate-400 font-medium"
+                      >Yearly Offer Bonus:</span
+                    >
+                    <span class="text-blue-400 font-bold" id="yearly-bonus"
+                      >+ ₹19,999</span
+                    >
+                  </div>
+
+                  <p
+                    class="text-[10px] text-slate-500 text-center font-medium mt-1"
+                  >
+                    (Includes 1 Month FREE with Annual Plan)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <script>
+        const stepData = [
+          {
+            img: "https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=400&fit=crop&crop=center",
+            title: "Create Your Account",
+            desc: "Sign up and get instant access to your AI calling dashboard",
+            time: "Estimated time: 2 minutes",
+            iconHTML: `<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle>`,
+            bullets: [
+              "Create your business account with company details",
+              "Choose your subscription plan",
+              "Access your personalized dashboard immediately",
+              "Start with our comprehensive onboarding guide",
+            ],
+          },
+          {
+            img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop&crop=center",
+            title: "Setup Phone Numbers",
+            desc: "Configure your business phone numbers and call routing",
+            time: "Estimated time: 10 minutes",
+            iconHTML: `<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>`,
+            bullets: [
+              "Choose local or toll-free numbers",
+              "Configure call forwarding and routing rules",
+              "Set up voicemail and call recording",
+              "Test your phone system integration",
+            ],
+          },
+          {
+            img: "https://images.unsplash.com/photo-1589903308904-1010c2294adc?w=600&h=400&fit=crop&crop=center",
+            title: "Configure AI Agents",
+            desc: "Set up your AI calling agents with custom scripts and workflows",
+            time: "Estimated time: 15 minutes",
+            iconHTML: `<circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>`,
+            bullets: [
+              "Create AI agents with custom personalities",
+              "Upload your business scripts and knowledge base",
+              "Configure voice AI settings",
+              "Set up CRM integrations and data sync",
+            ],
+          },
+          {
+            img: "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=600&h=400&fit=crop&crop=center",
+            title: "Import Your Contacts",
+            desc: "Upload your customer database and organize calling campaigns",
+            time: "Estimated time: 5 minutes",
+            iconHTML: `<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path>`,
+            bullets: [
+              "Import contacts from CSV or CRM systems",
+              "Organize contacts into calling lists",
+              "Set up automated calling sequences",
+              "Configure lead scoring and prioritization",
+            ],
+          },
+          {
+            img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop&crop=center",
+            title: "Launch Your Campaigns",
+            desc: "Go live with your AI calling campaigns and start automating",
+            time: "Estimated time: 5 minutes",
+            iconHTML: `<polygon points="5 3 19 12 5 21 5 3"></polygon>`,
+            bullets: [
+              "Test your AI agents with sample calls",
+              "Launch your first calling campaign",
+              "Monitor real-time performance metrics",
+              "Optimize based on analytics and results",
+            ],
+          },
+        ];
+
+        function activateStep(stepNum) {
+          const data = stepData[stepNum - 1];
+
+          // Update cards
+          document.querySelectorAll(".ss-step-card").forEach((el, index) => {
+            if (index + 1 === stepNum) {
+              el.classList.add("ss-active");
+              document
+                .getElementById("icon-" + (index + 1))
+                .classList.add("ss-icon-active");
+              document
+                .getElementById("icon-" + (index + 1))
+                .classList.remove("ss-icon-inactive");
+            } else {
+              el.classList.remove("ss-active");
+              document
+                .getElementById("icon-" + (index + 1))
+                .classList.remove("ss-icon-active");
+              document
+                .getElementById("icon-" + (index + 1))
+                .classList.add("ss-icon-inactive");
+            }
+          });
+
+          // Update details
+          document.getElementById("detail-img").src = data.img;
+          document.getElementById("detail-title").innerText = data.title;
+          document.getElementById("detail-desc").innerText = data.desc;
+          document.getElementById("detail-time").innerText = data.time;
+          document.getElementById("detail-icon").innerHTML =
+            `<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">${data.iconHTML}</svg>`;
+
+          const bulletsContainer = document.getElementById("detail-bullets");
+          bulletsContainer.innerHTML = "";
+          data.bullets.forEach((b) => {
+            bulletsContainer.innerHTML += `
+            <li>
+                <div class="ss-bullet-check">
+                    <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <span>${b}</span>
+            </li>`;
+          });
+        }
+      </script>
+
+      <section class="cta">
+        <div
+          class="cta-container animate-fade-in-up"
+          style="opacity: 1; transform: translateY(0px)"
+        >
+          <h2 class="cta-title">
+            Ready to Transform Your Customer Experience?
+          </h2>
+          <p class="cta-subtitle">Connect with us to book a free demo.</p>
+          <button
+            class="cta-button hover-scale pulse-glow"
+            onclick="
+              window.open(
+                'https://wa.me/919648165493?text=Hello%20AItelz%20im%20intrested%20i%20the%20voice%20chatbot',
+                '_blank',
+              )
+            "
+          >
+            Contact Sales
+          </button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-container">
+          <!-- Brand Section -->
+          <div
+            class="footer-brand animate-fade-in-up"
+            style="opacity: 1; transform: translateY(0px)"
+          >
+            <div class="footer-logo">
+              <img
+                src="logo.png"
+                alt="AItelz Logo"
+                style="
+                  height: 48px;
+                  width: auto;
+                  object-fit: contain;
+                  filter: brightness(0) invert(1);
+                "
+              />
+            </div>
+            <p class="footer-description">
+              Conversational AI agents for businesses. Call automation,
+              bookings, and always-on customer service. No more human staffing.
+            </p>
+            <p class="footer-copyright">
+              © 2026 AITELZ.com All rights reserved.
+            </p>
+          </div>
+
+          <!-- Links Section -->
+          <div class="footer-links-wrapper">
+            <div
+              class="footer-link-group animate-fade-in-up"
+              style="opacity: 1; transform: translateY(0px)"
+            >
+              <h4>Product</h4>
+              <ul>
+                <li><a href="#">Product</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#">Live Demo</a></li>
+              </ul>
+            </div>
+
+            <div
+              class="footer-link-group animate-fade-in-up"
+              style="opacity: 1; transform: translateY(0px)"
+            >
+              <h4>Company</h4>
+              <ul>
+                <li><a href="https://www.rainmindz.com/">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Newsletter & Social Section -->
+          <div
+            class="footer-newsletter animate-fade-in-up"
+            style="opacity: 1; transform: translateY(0px)"
+          >
+            <div class="rainmindz-section">
+              <h4>
+                Part of
+                <a
+                  href="https://rainmindz.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style="
+                    color: inherit;
+                    text-decoration: underline;
+                    text-underline-offset: 3px;
+                  "
+                  >Rainmindz</a
+                >
+              </h4>
+              <ul class="rainmindz-list">
+                <li><a href="https://aifilmz.com/">AIfilmz</a></li>
+                <li><a href="https://airatingz.com/">AIratingz</a></li>
+                <li><a href="https://aicrmz.com/">AICRMz</a></li>
+                <li><a href="https://aillmz.com/">AIllmz</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // =========================================
+        // 1. Smooth Scrolling Navigation
+        // =========================================
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute("href"));
+            if (target) {
+              target.scrollIntoView({ behavior: "smooth" });
+            }
+          });
+        });
+
+        // =========================================
+        // 2. Interactive Phone Dialpad
+        // =========================================
+        const dialDisplay = document.querySelector("#dial-display");
+        if (dialDisplay) {
+          const spans = dialDisplay.querySelectorAll("span");
+          const numberDisplay = spans[1];
+          if (numberDisplay) {
+            numberDisplay.innerText = "";
+          }
+          let dialValue = "";
+
+          const buttons = document.querySelectorAll(
+            ".grid.grid-cols-3.gap-x-5 > div",
+          );
+          buttons.forEach((btn) => {
+            btn.addEventListener("click", () => {
+              const charSpan = btn.querySelector("span:first-child");
+              if (
+                charSpan &&
+                dialValue.length < 10 &&
+                charSpan.innerText.trim().length === 1 &&
+                numberDisplay
+              ) {
+                dialValue += charSpan.innerText.trim();
+                numberDisplay.innerText = dialValue;
+              }
+            });
+          });
+
+          const delBtnObj = document.querySelector(".ri-delete-back-2-line");
+          if (delBtnObj) {
+            const deleteBtnWrapper = delBtnObj.parentElement;
+            deleteBtnWrapper.addEventListener("click", () => {
+              if (numberDisplay && dialValue.length > 0) {
+                dialValue = dialValue.slice(0, -1);
+                numberDisplay.innerText = dialValue;
+              }
+            });
+          }
+        }
+
+        // =========================================
+        // 3. Voice Demos Player
+        // =========================================
+        const voiceDemoBtns = document.querySelectorAll(
+          ".xl\\:bottom-0 .group",
+        );
+        voiceDemoBtns.forEach((group) => {
+          group.addEventListener("click", () => {
+            voiceDemoBtns.forEach((g) => {
+              const icon = g.querySelector("i");
+              if (icon) {
+                icon.classList.remove("ri-pause-line");
+                icon.classList.add("ri-play-fill");
+              }
+            });
+            const currIcon = group.querySelector("i");
+            if (currIcon) {
+              currIcon.classList.remove("ri-play-fill");
+              currIcon.classList.add("ri-pause-line");
+            }
+          });
+        });
+
+        // =========================================
+        // 4. Interactive 5-Step Stepper & Content Fade
+        // =========================================
+        const stepsList = document.querySelectorAll(".step-item");
+        const rightPanel = document.querySelector(".step-content-container");
+
+        if (stepsList.length > 0 && rightPanel) {
+          const rightTitle = document.getElementById("step-right-title");
+          const rightSub = document.getElementById("step-right-sub");
+          const rightTime = document.getElementById("step-right-time");
+          const rightUl = document.getElementById("step-right-ul");
+          const rightIcon = document.getElementById("step-right-icon");
+          const rightImage = document.getElementById("step-image");
+
+          const stepData = [
+            {
+              icon: "ri-user-line",
+              activeIcon: "ri-check-line",
+              title: "Create Your Account",
+              sub: "Sign up and get instant access to your AI calling dashboard",
+              time: "2 minutes",
+              image:
+                "https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+              bullets: [
+                "Create business account with company details",
+                "Choose your subscription plan",
+                "Access your personalized dashboard immediately",
+                "Start with our comprehensive onboarding guide",
+              ],
+            },
+            {
+              icon: "ri-phone-line",
+              activeIcon: "ri-phone-line",
+              title: "Setup Phone Numbers",
+              sub: "Configure your business phone numbers and call routing",
+              time: "10 minutes",
+              image:
+                "https://images.unsplash.com/photo-1556740758-90de374c12ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+              bullets: [
+                "Select desired country code",
+                "Pick an available number",
+                "Configure intelligent call routing",
+                "Test inbound functionality",
+              ],
+            },
+            {
+              icon: "ri-settings-3-line",
+              activeIcon: "ri-settings-3-line",
+              title: "Configure AI Agents",
+              sub: "Set up your AI calling agents with custom scripts and workflows",
+              time: "15 minutes",
+              image:
+                "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+              bullets: [
+                "Define AI persona structure",
+                "Upload tailored sales scripts",
+                "Set compliance guardrails",
+                "Provide FAQ knowledge base",
+              ],
+            },
+            {
+              icon: "ri-team-line",
+              activeIcon: "ri-team-line",
+              title: "Import Your Contacts",
+              sub: "Upload your customer database and organize calling campaigns",
+              time: "5 minutes",
+              image:
+                "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+              bullets: [
+                "Upload CSV database files",
+                "Map corresponding columns",
+                "Cleanse and filter leads",
+                "Generate target segments",
+              ],
+            },
+            {
+              icon: "ri-play-circle-line",
+              activeIcon: "ri-play-circle-line",
+              title: "Launch Your Campaigns",
+              sub: "Go live with your AI calling campaigns and start automating",
+              time: "5 minutes",
+              image:
+                "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+              bullets: [
+                "Attach AI agents to tasks",
+                "Select target audience batches",
+                "Determine calling schedule block",
+                "Ignite campaign logic",
+              ],
+            },
+          ];
+
+          stepsList.forEach((step, idx) => {
+            step.addEventListener("click", () => {
+              // Reset all left items to inactive state
+              stepsList.forEach((s, sIdx) => {
+                s.className =
+                  "bg-white/80 rounded-[16px] p-5 border border-gray-100 shadow-sm flex items-center justify-between cursor-pointer hover:border-gray-200 transition-colors step-item";
+                const iconBox = s.querySelector(".step-icon-box");
+                if (iconBox) {
+                  iconBox.className =
+                    "w-12 h-12 rounded-[12px] bg-[#f8fafc] text-[#64748b] border border-gray-100 flex items-center justify-center shrink-0 step-icon-box";
+                  const icon = iconBox.querySelector("i");
+                  if (icon)
+                    icon.className = `${stepData[sIdx].icon} text-[24px] step-icon`;
+                }
+                const arrow = s.querySelector(".step-arrow");
+                if (arrow)
+                  arrow.className =
+                    "ri-arrow-right-line text-gray-300 step-arrow";
+              });
+
+              // Set active state on clicked item
+              step.className =
+                "bg-white rounded-[16px] p-5 border border-[#3b82f6] shadow-[0_8px_30px_rgba(59,130,246,0.12)] flex items-center justify-between cursor-pointer relative overflow-hidden step-item";
+              const actIconBox = step.querySelector(".step-icon-box");
+              if (actIconBox) {
+                actIconBox.className =
+                  "w-12 h-12 rounded-[12px] bg-[#2563eb] text-white flex items-center justify-center shrink-0 shadow-md step-icon-box";
+                const actIcon = actIconBox.querySelector("i");
+                if (actIcon)
+                  actIcon.className = "ri-check-line text-[24px] step-icon";
+              }
+              const actArrow = step.querySelector(".step-arrow");
+              if (actArrow)
+                actArrow.className =
+                  "ri-arrow-right-line text-[#3b82f6] step-arrow";
+
+              // GSAP Fade out and update right panel content
+              const elementsToFade = [
+                rightTitle,
+                rightSub,
+                rightUl,
+                rightIcon,
+                rightTime,
+                rightImage,
+              ];
+
+              if (typeof gsap !== "undefined") {
+                gsap.to(elementsToFade, {
+                  opacity: 0,
+                  y: 10,
+                  duration: 0.2,
+                  onComplete: () => {
+                    const data = stepData[idx];
+                    if (rightTitle) rightTitle.innerText = data.title;
+                    if (rightSub) rightSub.innerText = data.sub;
+                    if (rightTime)
+                      rightTime.innerText = `Estimated time: ${data.time}`;
+                    if (rightIcon)
+                      rightIcon.className = `${data.icon} text-[28px]`;
+                    if (rightImage) rightImage.src = data.image;
+
+                    if (rightUl) {
+                      rightUl.innerHTML = data.bullets
+                        .map(
+                          (b) => `
+                                <li class="flex items-center gap-4">
+                                    <div class="w-[24px] h-[24px] rounded-full bg-[#2563eb] flex items-center justify-center text-white shrink-0 shadow-sm">
+                                        <i class="ri-check-line text-[14px]"></i>
+                                    </div>
+                                    ${b}
+                                </li>
+                            `,
+                        )
+                        .join("");
+                    }
+                    // Fade in new content
+                    gsap.to(elementsToFade, {
+                      opacity: 1,
+                      y: 0,
+                      duration: 0.3,
+                      stagger: 0.05,
+                    });
+                  },
+                });
+              }
+            });
+          });
+        }
+
+        // =========================================
+        // 5. Pricing Toggle (Monthly/Annually)
+        // =========================================
+        const pricingToggleBox = document.querySelector(".mb-\\[4rem\\]");
+        if (pricingToggleBox) {
+          const toggleSwitch = pricingToggleBox.querySelector(".w-\\[52px\\]");
+          if (toggleSwitch) {
+            const toggleThumb = toggleSwitch.querySelector("div");
+            const monthLabel = toggleSwitch.previousElementSibling;
+            const yearLabel = toggleSwitch.nextElementSibling;
+            const plans = document.querySelectorAll(
+              "#pricing .bg-\\[\\#1a1c23\\]",
+            );
+
+            let savedBadges = [];
+            let isAnnual = false;
+
+            if (toggleThumb && monthLabel && yearLabel) {
+              toggleSwitch.addEventListener("click", () => {
+                isAnnual = !isAnnual;
+
+                // Toggle Slide Animation
+                toggleThumb.style.transform = isAnnual
+                  ? "translateX(24px)"
+                  : "translateX(0)";
+
+                // Toggle Labels
+                monthLabel.className = isAnnual
+                  ? "text-[15px] font-medium text-[#a0aec0]"
+                  : "text-[15px] font-semibold text-[#1a202c]";
+                yearLabel.className = isAnnual
+                  ? "text-[15px] font-semibold text-[#1a202c]"
+                  : "text-[15px] font-medium text-[#a0aec0]";
+
+                const priceMap = [
+                  { m: "₹19,999", a: "₹2,19,989", save: "₹19,999" },
+                  { m: "₹69,999", a: "₹7,69,989", save: "₹69,999" },
+                  { m: "₹1,99,999", a: "₹21,99,989", save: "₹1,99,999" },
+                ];
+
+                // Remove old save badges
+                savedBadges.forEach((b) => b.remove());
+                savedBadges = [];
+
+                // Animate Numbers
+                for (let i = 1; i <= 3; i++) {
+                  if (plans[i]) {
+                    const priceEl = plans[i].querySelector(
+                      ".flex.items-baseline span:first-child",
+                    );
+                    if (priceEl && typeof gsap !== "undefined") {
+                      // Smooth fade and text change
+                      gsap.to(priceEl, {
+                        y: -10,
+                        opacity: 0,
+                        duration: 0.15,
+                        onComplete: () => {
+                          priceEl.innerText = isAnnual
+                            ? priceMap[i - 1].a
+                            : priceMap[i - 1].m;
+                          gsap.fromTo(
+                            priceEl,
+                            { y: 10, opacity: 0 },
+                            {
+                              opacity: 1,
+                              y: 0,
+                              duration: 0.3,
+                              ease: "back.out(1.5)",
+                            },
+                          );
+                        },
+                      });
+
+                      if (isAnnual) {
+                        const badge = document.createElement("div");
+                        badge.className =
+                          "text-green-400 text-[11px] font-bold mt-1 tracking-wide save-badge flex justify-center w-full pb-2 opacity-0";
+                        badge.innerText = `Save ${priceMap[i - 1].save} with Yearly Plan`;
+
+                        const itemsBaseline = plans[i].querySelector(
+                          ".flex.items-baseline",
+                        );
+                        if (itemsBaseline) {
+                          itemsBaseline.after(badge);
+                          savedBadges.push(badge);
+                          gsap.to(badge, {
+                            opacity: 1,
+                            duration: 0.4,
+                            delay: 0.2,
+                          });
+                        }
+                      }
+                    }
+                  }
+                }
+              });
+            }
+          }
+        }
+
+        // =========================================
+        // 6. Real-Time GSAP ROI Calculator
+        // =========================================
+        const sliders = document.querySelectorAll('input[type="range"]');
+        if (sliders.length === 2 && typeof gsap !== "undefined") {
+          const [agentsSlider, salarySlider] = sliders;
+          const agentsDisp =
+            agentsSlider.previousElementSibling.querySelector("div");
+          const salaryDisp =
+            salarySlider.previousElementSibling.querySelector("div");
+
+          const monthlyRs = document.querySelector(
+            ".bg-\\[\\#f8fafc\\] p.text-\\[28px\\]",
+          );
+          const yearlyRs = document.querySelector(
+            ".bg-\\[\\#111827\\] p.text-\\[32px\\]",
+          );
+
+          const opRsArr = document.querySelectorAll(
+            ".bg-\\[\\#111827\\] .flex.justify-between.items-center",
+          );
+          const opRs = opRsArr[0]
+            ? opRsArr[0].querySelector(".text-white")
+            : null;
+
+          const formatINR = (num) =>
+            new Intl.NumberFormat("en-IN", {
+              style: "currency",
+              currency: "INR",
+              maximumFractionDigits: 0,
+            }).format(num);
+
+          const updateTrack = (el) => {
+            const val = ((el.value - el.min) / (el.max - el.min)) * 100;
+            el.style.background = `linear-gradient(to right, #2563eb ${val}%, #e2e8f0 ${val}%)`;
+          };
+
+          // Object to hold current states for GSAP to tween
+          let roiState = { monthly: 0, yearly: 0, op: 0 };
+
+          const calculateROI = () => {
+            let agents = parseInt(agentsSlider.value);
+            let salary = parseInt(salarySlider.value);
+
+            if (agentsDisp) agentsDisp.innerText = agents;
+            if (salaryDisp) salaryDisp.innerText = formatINR(salary);
+
+            let monthlySave = agents * salary - agents * 19999;
+            if (monthlySave < 0) monthlySave = 0;
+            let yearlySave = monthlySave * 12 + 19999;
+            let opSave = monthlySave * 12;
+
+            updateTrack(agentsSlider);
+            updateTrack(salarySlider);
+
+            // GSAP Number Counter Animation
+            gsap.to(roiState, {
+              monthly: monthlySave,
+              yearly: yearlySave,
+              op: opSave,
+              duration: 0.4,
+              ease: "power2.out",
+              onUpdate: () => {
+                if (monthlyRs)
+                  monthlyRs.innerText = formatINR(roiState.monthly).replace(
+                    /\.00$/,
+                    "",
+                  );
+                if (yearlyRs)
+                  yearlyRs.innerText = formatINR(roiState.yearly).replace(
+                    /\.00$/,
+                    "",
+                  );
+                if (opRs)
+                  opRs.innerText = formatINR(roiState.op).replace(/\.00$/, "");
+              },
+            });
+          };
+
+          agentsSlider.addEventListener("input", calculateROI);
+          salarySlider.addEventListener("input", calculateROI);
+
+          calculateROI(); // Init
+        }
+
+        // =========================================
+        // 7. WhatsApp Redirect
+        // =========================================
+        const redirectButtons = document.querySelectorAll("button");
+        redirectButtons.forEach((btn) => {
+          const txt = btn.innerText.toLowerCase();
+          if (txt.includes("book a demo") || txt.includes("contact sales")) {
+            btn.addEventListener("click", () => {
+              window.open(
+                "https://wa.me/919648165493?text=Hello%20Aitelz%20im%20intrested%20i%20the%20voice%20chatbot",
+                "_blank",
+              );
+            });
+          }
+        });
+
+        // =========================================
+        // 8. GSAP Scroll Reveal & Winding Path Anim
+        // =========================================
+        if (
+          typeof gsap !== "undefined" &&
+          typeof ScrollTrigger !== "undefined"
+        ) {
+          gsap.registerPlugin(ScrollTrigger);
+
+          // Animate SVG Winding Path
+          const windingPath = document.getElementById("winding-path");
+          if (windingPath) {
+            const pathLength = windingPath.getTotalLength();
+            gsap.set(windingPath, {
+              strokeDasharray: pathLength,
+              strokeDashoffset: pathLength,
+            });
+
+            gsap.to(windingPath, {
+              strokeDashoffset: 0,
+              ease: "none",
+              scrollTrigger: {
+                trigger: "#covers",
+                start: "top 60%",
+                end: "bottom center",
+                scrub: 1,
+              },
+            });
+          }
+
+          // Animate HowToGetStarted SVG Line
+          const getStartedPath = document.querySelector(
+            ".how-to-get-started .connector-path-fill",
+          );
+          if (getStartedPath && getStartedPath.getTotalLength) {
+            const tl = getStartedPath.getTotalLength();
+            gsap.set(getStartedPath, {
+              strokeDasharray: tl,
+              strokeDashoffset: tl,
+            });
+
+            gsap.to(getStartedPath, {
+              strokeDashoffset: 0,
+              ease: "none",
+              scrollTrigger: {
+                trigger: ".how-to-get-started",
+                start: "top 30%",
+                end: "bottom 80%",
+                scrub: 1,
+              },
+            });
+          }
+
+          // Fade up section headers
+          gsap.utils
+            .toArray("section h2, section .text-center > p")
+            .forEach((el) => {
+              gsap.fromTo(
+                el,
+                { opacity: 0, y: 30 },
+                {
+                  opacity: 1,
+                  y: 0,
+                  duration: 0.8,
+                  ease: "power2.out",
+                  scrollTrigger: { trigger: el, start: "top 90%" },
+                },
+              );
+            });
+
+          // Stagger grid cards globally
+          gsap.utils.toArray(".grid").forEach((grid) => {
+            const cards = grid.querySelectorAll(
+              ".bg-white, .bg-\\[\\#1a1c23\\], .bg-\\[\\#fafafa\\]",
+            );
+            if (cards.length > 0) {
+              gsap.fromTo(
+                cards,
+                { opacity: 0, scale: 0.95, y: 40 },
+                {
+                  opacity: 1,
+                  scale: 1,
+                  y: 0,
+                  duration: 0.8,
+                  stagger: 0.15,
+                  ease: "power3.out",
+                  scrollTrigger: { trigger: grid, start: "top 85%" },
+                },
+              );
+            }
+          });
+
+          // Media Showcase Scroll Animation
+          const mediaContainer = document.querySelector(".media-container");
+          if (mediaContainer) {
+            gsap.fromTo(
+              mediaContainer,
+              { scale: 0.6, opacity: 0.8, borderRadius: "32px" },
+              {
+                scale: 1,
+                opacity: 1,
+                borderRadius: "24px",
+                ease: "none",
+                scrollTrigger: {
+                  trigger: ".media-showcase",
+                  start: "top bottom",
+                  end: "top 20%",
+                  scrub: true,
+                },
+              },
+            );
+          }
+        }
+      });
+    </script>
+  </body>
+</html>
